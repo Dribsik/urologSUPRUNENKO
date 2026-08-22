@@ -15,7 +15,6 @@
 
 <body>
 
-
 <header>
 
     <div class="container header">
@@ -25,15 +24,11 @@
             <div class="logo-icon">⚕</div>
 
             <div>
-
                 <h1>Урологічний кабінет</h1>
-
                 <p>лікаря Супруненка</p>
-
             </div>
 
         </div>
-
 
         <nav>
 
@@ -51,44 +46,14 @@
                 🤖 ІІ-помічник
             </a>
 
-            <a href="zapis.html" class="appointment-button">
+            <a href="zapis.html" class="appointment-button active">
                 📅 Запис
             </a>
 
         </nav>
 
     </div>
-<script>
-const themeToggle = document.getElementById("themeToggle");
-const savedTheme = localStorage.getItem("theme");
 
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    themeToggle.textContent = "☀️";
-}
-
-themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("dark-mode");
-    const dark = document.body.classList.contains("dark-mode");
-    localStorage.setItem("theme", dark ? "dark" : "light");
-    themeToggle.textContent = dark ? "☀️" : "🌙";
-});
-
-const cookieBanner = document.getElementById("cookieBanner");
-const cookieChoice = localStorage.getItem("cookieChoice");
-
-if (cookieChoice) cookieBanner.classList.add("hidden");
-
-document.getElementById("acceptCookies").addEventListener("click", () => {
-    localStorage.setItem("cookieChoice", "accepted");
-    cookieBanner.classList.add("hidden");
-});
-
-document.getElementById("rejectCookies").addEventListener("click", () => {
-    localStorage.setItem("cookieChoice", "rejected");
-    cookieBanner.classList.add("hidden");
-});
-</script>
 </header>
 
 
@@ -108,79 +73,89 @@ document.getElementById("rejectCookies").addEventListener("click", () => {
 
         <div class="ai-chat">
 
+            <!-- FORMspree -->
+
             <form
-                action="mailto:exsam@gmail.com"
-                method="post"
-                enctype="text/plain"
+                action="https://formspree.io/f/mljrvzyn"
+                method="POST"
             >
 
-                <div style="padding: 25px;">
+                <div style="padding:25px;">
 
-                    <label>
-                        Ваше ім’я
+                    <label for="name">
+                        Ваше ім’я 
                     </label>
 
                     <input
+                        id="name"
                         type="text"
                         name="Ім’я"
                         required
                         placeholder="Введіть ваше ім’я"
-                        style="width:100%; padding:14px; margin:8px 0 18px; border:1px solid #ccdadd; border-radius:7px;"
                     >
 
 
-                    <label>
+                    <label for="phone">
                         Номер телефону
                     </label>
 
                     <input
+                        id="phone"
                         type="tel"
                         name="Телефон"
                         required
                         placeholder="+380..."
-                        style="width:100%; padding:14px; margin:8px 0 18px; border:1px solid #ccdadd; border-radius:7px;"
                     >
 
 
-                    <label>
-                        Бажана дата
+                    <label for="date">
+                        Бажана дата (лікар вам передзвонить для уточнення дати та місяця)
                     </label>
 
                     <input
+                        id="date"
                         type="date"
                         name="Дата"
-                        style="width:100%; padding:14px; margin:8px 0 18px; border:1px solid #ccdadd; border-radius:7px;"
                     >
 
 
-                    <label>
-                        Бажаний час
+                    <label for="time">
+                        Бажаний діапазон часу (лікар вам передзвонить для уточнення часу)
                     </label>
 
                     <input
+                        id="time"
                         type="time"
                         name="Час"
-                        style="width:100%; padding:14px; margin:8px 0 18px; border:1px solid #ccdadd; border-radius:7px;"
                     >
 
 
-                    <label>
+                    <label for="comment">
                         Коментар
                     </label>
 
                     <textarea
+                        id="comment"
                         name="Коментар"
                         rows="5"
                         placeholder="Коротко опишіть питання..."
-                        style="width:100%; padding:14px; margin:8px 0 20px; border:1px solid #ccdadd; border-radius:7px; resize:vertical;"
                     ></textarea>
+
+
+                    <!-- Тема листа -->
+
+                    <input
+                        type="hidden"
+                        name="_subject"
+                        value="Нова заявка на запис — Урологічний кабінет"
+                    >
 
 
                     <button
                         type="submit"
-                        style="width:100%; padding:15px; border:none; border-radius:7px; background:#087fc1; color:white; font-size:17px; cursor:pointer;"
+                        class="appointment-submit"
                     >
-                        📅 Поки що не доступно
+                        📅 Надіслати заявку
                     </button>
 
                 </div>
@@ -190,8 +165,12 @@ document.getElementById("rejectCookies").addEventListener("click", () => {
 
             <div class="ai-disclaimer">
 
-                Після надсилання заявки необхідно дочекатися
-                підтвердження запису.
+                <span>ℹ️</span>
+
+                <div>
+                    Після надсилання заявки необхідно дочекатися
+                    дзвінка від нашого лікаря.
+                </div>
 
             </div>
 
@@ -217,7 +196,6 @@ document.getElementById("rejectCookies").addEventListener("click", () => {
     </div>
 
 </footer>
-
 
 </body>
 </html>
