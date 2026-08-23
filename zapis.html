@@ -22,7 +22,7 @@
 
     <div class="container header">
 
-        <div class="logo">
+        <a href="index.html" class="logo">
 
             <div class="logo-icon">⚕</div>
 
@@ -31,29 +31,19 @@
                 <p>лікаря Супруненка</p>
             </div>
 
-        </div>
+        </a>
 
         <nav>
 
-            <a href="index.html">
-                Головна
-            </a>
+            <a href="index.html">Головна</a>
 
-            <a href="ceny.html">
-                Ціни
-            </a>
+            <a href="ceny.html">Ціни</a>
 
-            <a href="fotogalereya.html">
-                Фотогалерея
-            </a>
+            <a href="fotogalereya.html">Фотогалерея</a>
 
-            <a href="vidguky.html">
-                Відгуки
-            </a>
+            <a href="vidguky.html">Відгуки</a>
 
-            <a href="kontakty.html">
-                Контакти
-            </a>
+            <a href="kontakty.html">Контакти</a>
 
             <a href="ai.html" class="ai-button">
                 🤖 ІІ-помічник
@@ -65,6 +55,21 @@
             >
                 📅 Запис
             </a>
+
+            <a
+                href="kabinet.html"
+                class="cabinet-button"
+            >
+                👤 Кабінет
+            </a>
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+            >
+                🌙
+            </button>
 
         </nav>
 
@@ -88,10 +93,6 @@
 
 
         <div class="ai-chat">
-
-            <!-- =========================
-                 FORMSPREE
-                 ========================= -->
 
             <form
                 action="https://formspree.io/f/xljrvqbg"
@@ -126,8 +127,20 @@
                     >
 
 
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        name="Email"
+                        placeholder="example@gmail.com"
+                    >
+
+
                     <label for="date">
-                        Бажана дата (лікар вам передзвонить для уточнення дати та місяця)
+                        Бажана дата
                     </label>
 
                     <input
@@ -138,7 +151,7 @@
 
 
                     <label for="time">
-                        Бажаний час (лікар вам передзвонить для уточнення часу)
+                        Бажаний час
                     </label>
 
                     <input
@@ -159,8 +172,6 @@
                         placeholder="Коротко опишіть питання..."
                     ></textarea>
 
-
-                    <!-- Тема листа -->
 
                     <input
                         type="hidden"
@@ -216,6 +227,7 @@
 </footer>
 
 
-</body>
+<script src="script.js"></script>
 
-</html>>
+</body>
+</html>
