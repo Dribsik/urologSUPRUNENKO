@@ -4586,3 +4586,1367 @@ body:not(.dark-mode) .empty-appointments-content strong {
         font-size: 21px;
     }
 }
+/* =========================================================
+   HOME PAGE — MODERN REDESIGN
+========================================================= */
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: rgba(90, 75, 180, 0.08);
+    top: -220px;
+    right: -120px;
+    pointer-events: none;
+}
+
+.home-hero .hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* HERO TEXT */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border-radius: 999px;
+    background: rgba(88, 74, 180, 0.09);
+    color: #5d50b5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 {
+    max-width: 700px;
+    line-height: 1.08;
+}
+
+.hero-text h2 span {
+    color: #5d50b5;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hero-main-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-main-button span {
+    font-size: 20px;
+}
+
+.hero-phone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #25243a;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero-phone > span {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-phone small {
+    color: #85839a;
+    font-size: 11px;
+    margin-bottom: 2px;
+    font-weight: 500;
+}
+
+.hero-trust {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.hero-trust > div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.hero-trust strong {
+    color: #27253a;
+    font-size: 20px;
+}
+
+.hero-trust span {
+    color: #88869a;
+    font-size: 12px;
+}
+
+
+/* DOCTOR CARD */
+
+.doctor-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.doctor-photo {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #eeeef7;
+}
+
+.doctor-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.doctor-status {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #27b978;
+    color: white;
+    border: 4px solid white;
+    font-weight: 900;
+}
+
+.doctor-info {
+    padding-top: 20px;
+}
+
+.doctor-info > span {
+    font-size: 11px;
+    color: #6658bd;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.doctor-info h3 {
+    margin: 7px 0;
+    font-size: 25px;
+}
+
+.doctor-info p {
+    color: #7c7a8f;
+    margin: 0;
+}
+
+.doctor-experience {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.doctor-experience strong {
+    font-size: 22px;
+    color: #5c4fb0;
+}
+
+.doctor-experience span {
+    color: #77758a;
+    font-size: 13px;
+}
+
+.doctor-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(80, 75, 120, 0.12);
+    color: #5b4eb0;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+
+/* QUICK INFO */
+
+.home-quick-info {
+    padding: 25px 0 65px;
+    background: #f8f8fc;
+}
+
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.quick-info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    border-radius: 18px;
+    background: white;
+    border: 1px solid rgba(70, 65, 110, 0.08);
+    box-shadow: 0 10px 30px rgba(40, 35, 80, 0.04);
+}
+
+.quick-icon {
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #efedff;
+    font-size: 22px;
+}
+
+.quick-info-card > div:last-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.quick-info-card span {
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 800;
+    color: #817f92;
+}
+
+.quick-info-card strong {
+    margin-top: 4px;
+    color: #29273b;
+}
+
+.quick-info-card p {
+    margin: 3px 0 0;
+    color: #8a8899;
+    font-size: 12px;
+}
+
+
+/* GENERAL HOME SECTIONS */
+
+.home-section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.section-heading-modern {
+    max-width: 720px;
+    margin-bottom: 45px;
+}
+
+.section-heading-modern.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-heading-modern > span {
+    color: #6457b8;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.section-heading-modern h2 {
+    margin: 10px 0 15px;
+}
+
+.section-heading-modern p {
+    color: #7f7d90;
+    line-height: 1.7;
+}
+
+
+/* SYMPTOMS */
+
+.symptoms {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.symptoms > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 60px;
+    padding: 15px 18px;
+    background: white;
+    border: 1px solid rgba(70, 65, 110, 0.08);
+    border-radius: 14px;
+    color: #45435a;
+    box-shadow: 0 8px 25px rgba(40, 35, 80, 0.035);
+}
+
+.symptoms > div span {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e9f8f1;
+    color: #25a76d;
+    font-weight: 900;
+}
+
+.section-action {
+    margin-top: 30px;
+}
+
+
+/* SERVICES */
+
+.modern-service-card {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.modern-service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(50, 45, 100, 0.12);
+}
+
+.modern-service-card .service-number {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: #d5d2ea;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.modern-service-card h3 {
+    margin-top: 18px;
+}
+
+.modern-service-card a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #5d50b5;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+
+/* STEPS */
+
+.steps {
+    position: relative;
+}
+
+.step {
+    position: relative;
+    transition: transform 0.25s ease;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+}
+
+.step-number {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: #5e51b4;
+    color: white;
+    font-weight: 900;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(94, 81, 180, 0.25);
+}
+
+.step h3 {
+    margin-bottom: 8px;
+}
+
+.step p {
+    color: #858398;
+    line-height: 1.6;
+}
+
+
+/* REVIEWS */
+
+.reviews {
+    background: #f8f8fc;
+}
+
+.review-card {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(45, 40, 90, 0.1);
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #eae8ff;
+    color: #5c50b0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+}
+
+.review-author div:last-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-author span {
+    color: #9290a0;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.reviews-button {
+    text-align: center;
+    margin-top: 35px;
+}
+
+
+/* CTA */
+
+.home-appointment {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.appointment-content > span {
+    display: block;
+    color: #c9c6e8;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.appointment-content h2 {
+    margin-bottom: 10px;
+}
+
+.appointment-content p {
+    opacity: 0.8;
+}
+
+.appointment-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.appointment-button span {
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+body.dark-mode .home-quick-info,
+body.dark-mode .reviews {
+    background: #11111a;
+}
+
+body.dark-mode .quick-info-card,
+body.dark-mode .symptoms > div {
+    background: #191923;
+    border-color: rgba(255,255,255,0.07);
+}
+
+body.dark-mode .quick-info-card strong,
+body.dark-mode .symptoms > div {
+    color: #eeeef5;
+}
+
+body.dark-mode .hero-phone,
+body.dark-mode .hero-trust strong {
+    color: #eeeef5;
+}
+
+body.dark-mode .doctor-status {
+    border-color: #191923;
+}
+
+body.dark-mode .doctor-link {
+    border-color: rgba(255,255,255,0.08);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .quick-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .symptoms {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-trust {
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .home-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-main-button {
+        justify-content: center;
+    }
+
+    .hero-phone {
+        justify-content: center;
+    }
+
+    .hero-trust {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero-trust > div:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .doctor-photo {
+        height: 250px;
+    }
+
+    .quick-info-card {
+        padding: 17px;
+    }
+
+    .section-heading-modern h2 {
+        font-size: 28px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* =========================================================
+   REVIEWS PAGE
+========================================================= */
+
+.reviews-page {
+    padding: 70px 0;
+    min-height: 70vh;
+}
+
+.reviews-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    align-items: start;
+    margin-top: 40px;
+}
+
+.reviews-list {
+    display: grid;
+    gap: 20px;
+}
+
+.review-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8eeee;
+}
+
+.review-stars {
+    color: #f5b301;
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.review-text {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.review-author {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.review-author strong {
+    color: #173b3f;
+    font-size: 17px;
+}
+
+.review-author span {
+    color: #888;
+    font-size: 14px;
+}
+
+.review-form-box {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8eeee;
+    position: sticky;
+    top: 20px;
+}
+
+.review-form-box h3 {
+    margin-top: 0;
+    color: #173b3f;
+    font-size: 24px;
+}
+
+.review-form-box > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.review-form-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-form-box label {
+    margin: 12px 0 7px;
+    font-weight: 600;
+    color: #304b4f;
+}
+
+.review-form-box input,
+.review-form-box select,
+.review-form-box textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #d8e1e1;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    color: #333;
+}
+
+.review-form-box textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.review-form-box input:focus,
+.review-form-box select:focus,
+.review-form-box textarea:focus {
+    outline: none;
+    border-color: #2d7775;
+    box-shadow: 0 0 0 3px rgba(45, 119, 117, 0.12);
+}
+
+.review-form-box .appointment-submit {
+    margin-top: 22px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* DARK MODE */
+
+.dark-mode .review-card,
+.dark-mode .review-form-box {
+    background: #172628;
+    border-color: #294144;
+}
+
+.dark-mode .review-text {
+    color: #c9d5d6;
+}
+
+.dark-mode .review-author strong,
+.dark-mode .review-form-box h3 {
+    color: #ffffff;
+}
+
+.dark-mode .review-form-box > p,
+.dark-mode .review-author span {
+    color: #aababc;
+}
+
+.dark-mode .review-form-box input,
+.dark-mode .review-form-box select,
+.dark-mode .review-form-box textarea {
+    background: #203437;
+    color: #ffffff;
+    border-color: #385356;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .reviews-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .review-form-box {
+        position: static;
+    }
+
+    .reviews-page {
+        padding: 45px 0;
+    }
+
+}
+/* =========================================================
+   MOBILE ADAPTATION
+   Для телефонов 360px — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+    /* Общие настройки */
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+
+    /* =====================================================
+       HEADER
+    ===================================================== */
+
+    header {
+        position: relative;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .logo {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .logo-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+        flex-shrink: 0;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+        line-height: 1.2;
+    }
+
+    .logo p {
+        font-size: 13px;
+    }
+
+
+    /* =====================================================
+       MENU
+    ===================================================== */
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 7px;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 9px 10px;
+        border-radius: 10px;
+    }
+
+    nav .ai-button,
+    nav .appointment-button,
+    nav .cabinet-button {
+        font-size: 13px;
+    }
+
+    .theme-toggle {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .hero-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .small-title {
+        font-size: 12px;
+    }
+
+    .hero-text .button {
+        display: block;
+        width: 100%;
+        padding: 15px 18px;
+        font-size: 15px;
+    }
+
+
+    /* =====================================================
+       DOCTOR CARD
+    ===================================================== */
+
+    .doctor-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 18px;
+    }
+
+    .doctor-icon img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .doctor-card h3 {
+        font-size: 21px;
+    }
+
+
+    /* =====================================================
+       SECTIONS
+    ===================================================== */
+
+    section {
+        width: 100%;
+    }
+
+    .info,
+    .services,
+    .how-it-works,
+    .reviews,
+    .appointment {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .section-title {
+        font-size: 26px;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .center-text {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================================
+       SYMPTOMS
+    ===================================================== */
+
+    .symptoms {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .symptoms > div {
+        width: 100%;
+        padding: 14px;
+        font-size: 14px;
+    }
+
+
+    /* =====================================================
+       SERVICE CARDS
+    ===================================================== */
+
+    .cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================================
+       HOW IT WORKS
+    ===================================================== */
+
+    .steps {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .step {
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .step-number {
+        margin: 0 auto 12px;
+    }
+
+    .step h3 {
+        font-size: 18px;
+    }
+
+    .step p {
+        font-size: 14px;
+    }
+
+
+    /* =====================================================
+       REVIEWS
+    ===================================================== */
+
+    .reviews-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 22px 18px;
+    }
+
+    .review-stars {
+        font-size: 20px;
+    }
+
+    .review-text {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================================
+       APPOINTMENT
+    ===================================================== */
+
+    .appointment-box {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        text-align: center;
+    }
+
+    .appointment-box h2 {
+        font-size: 25px;
+    }
+
+    .appointment-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .appointment-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .appointment-buttons .phone {
+        padding: 14px;
+    }
+
+
+    /* =====================================================
+       FORMS
+    ===================================================== */
+
+    form {
+        width: 100%;
+    }
+
+    input,
+    textarea,
+    select {
+        width: 100%;
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    textarea {
+        min-height: 130px;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+        min-height: 45px;
+    }
+
+    .appointment-submit {
+        width: 100%;
+        padding: 14px 18px;
+        font-size: 15px;
+    }
+
+
+    /* =====================================================
+       AI CHAT
+    ===================================================== */
+
+    .ai-section {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .ai-chat {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .ai-chat form > div {
+        padding: 18px !important;
+    }
+
+
+    /* =====================================================
+       GALLERY
+    ===================================================== */
+
+    .gallery,
+    .gallery-grid,
+    .photos,
+    .photo-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery img,
+    .gallery-grid img,
+    .photos img,
+    .photo-grid img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+
+    footer {
+        padding: 25px 0;
+        text-align: center;
+    }
+
+    footer p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+
+    /* =====================================================
+       FLOATING BUTTONS
+    ===================================================== */
+
+    .floating-buttons {
+        position: fixed;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+
+        display: flex;
+        gap: 8px;
+
+        z-index: 9999;
+    }
+
+    .floating-button {
+        flex: 1;
+        min-width: 0;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 12px 8px;
+
+        font-size: 13px;
+        border-radius: 12px;
+    }
+
+
+    /* =====================================================
+       COOKIE
+    ===================================================== */
+
+    .cookie-banner {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+
+        width: auto;
+
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .cookie-text {
+        font-size: 13px;
+    }
+
+    .cookie-buttons {
+        display: flex;
+        gap: 8px;
+    }
+
+    .cookie-buttons button {
+        flex: 1;
+    }
+
+
+    /* =====================================================
+       CABINET
+    ===================================================== */
+
+    .dashboard,
+    .auth-block {
+        width: 100%;
+    }
+
+    .profile-card,
+    .history-card,
+    .next-appointment-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .history-card-body {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .history-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .history-card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .next-appointment-card {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+
+    /* =====================================================
+       NOTIFICATION
+    ===================================================== */
+
+    .cabinet-notification {
+        left: 10px !important;
+        right: 10px !important;
+        bottom: 15px !important;
+        width: auto !important;
+        max-width: none !important;
+    }
+
+
+    /* =====================================================
+       IMAGES
+    ===================================================== */
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* =====================================================
+       SMALL PHONES
+       360px и меньше
+    ===================================================== */
+
+    @media (max-width: 380px) {
+
+        .container {
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+
+        .logo h1 {
+            font-size: 16px;
+        }
+
+        nav a {
+            font-size: 12px;
+            padding: 8px;
+        }
+
+        .hero-text h2 {
+            font-size: 27px;
+        }
+
+        .section-title {
+            font-size: 23px;
+        }
+
+        .floating-button {
+            font-size: 12px;
+        }
+
+    }
+
+}

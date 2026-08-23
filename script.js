@@ -1647,3 +1647,389 @@ document.addEventListener(
 
     }
 );
+/* =========================================================
+   GLOBAL SITE
+   COMMON JAVASCRIPT
+========================================================= */
+
+
+/* =========================================================
+   ACTIVE PAGE
+========================================================= */
+
+function setActivePage() {
+
+    const currentPage =
+        window.location.pathname
+            .split("/")
+            .pop() || "index.html";
+
+    document.querySelectorAll("nav a").forEach(
+        function (link) {
+
+            const href =
+                link.getAttribute("href");
+
+            if (!href) {
+                return;
+            }
+
+            if (
+                href === currentPage &&
+                !link.classList.contains("theme-toggle")
+            ) {
+
+                link.classList.add("active");
+
+            } else if (
+                !link.classList.contains("appointment-button") &&
+                !link.classList.contains("cabinet-button") &&
+                !link.classList.contains("ai-button")
+            ) {
+
+                link.classList.remove("active");
+            }
+
+        }
+    );
+}
+
+
+/* =========================================================
+   SMOOTH SCROLL
+========================================================= */
+
+function enableSmoothScroll() {
+
+    document.querySelectorAll(
+        'a[href^="#"]'
+    ).forEach(
+        function (link) {
+
+            link.addEventListener(
+                "click",
+                function (event) {
+
+                    const targetId =
+                        link.getAttribute("href");
+
+                    if (
+                        !targetId ||
+                        targetId === "#"
+                    ) {
+                        return;
+                    }
+
+                    const target =
+                        document.querySelector(
+                            targetId
+                        );
+
+                    if (!target) {
+                        return;
+                    }
+
+                    event.preventDefault();
+
+                    target.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+
+                }
+            );
+
+        }
+    );
+}
+
+
+/* =========================================================
+   BUTTON ANIMATION
+========================================================= */
+
+function enableButtonEffects() {
+
+    document.querySelectorAll(
+        "button, .button, .appointment-button, .appointment-submit"
+    ).forEach(
+        function (button) {
+
+            button.addEventListener(
+                "mousedown",
+                function () {
+
+                    button.classList.add(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+            button.addEventListener(
+                "mouseup",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+            button.addEventListener(
+                "mouseleave",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+        }
+    );
+}
+
+
+/* =========================================================
+   SCROLL TO TOP
+========================================================= */
+
+function createScrollTopButton() {
+
+    if (
+        document.querySelector(
+            ".scroll-top-button"
+        )
+    ) {
+        return;
+    }
+
+
+    const button =
+        document.createElement("button");
+
+
+    button.className =
+        "scroll-top-button";
+
+    button.type =
+        "button";
+
+    button.innerHTML =
+        "↑";
+
+    button.setAttribute(
+        "aria-label",
+        "На початок сторінки"
+    );
+
+
+    document.body.appendChild(
+        button
+    );
+
+
+    window.addEventListener(
+        "scroll",
+        function () {
+
+            if (window.scrollY > 500) {
+
+                button.classList.add(
+                    "show"
+                );
+
+            } else {
+
+                button.classList.remove(
+                    "show"
+                );
+            }
+
+        }
+    );
+
+
+    button.addEventListener(
+        "click",
+        function () {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        }
+    );
+}
+
+
+/* =========================================================
+   PHONE LINKS
+========================================================= */
+
+function protectPhoneLinks() {
+
+    document.querySelectorAll(
+        'a[href^="tel:"]'
+    ).forEach(
+        function (link) {
+
+            link.addEventListener(
+                "click",
+                function () {
+
+                    console.log(
+                        "Дзвінок:",
+                        link.href
+                    );
+
+                }
+            );
+
+        }
+    );
+}
+
+
+/* =========================================================
+   FORM LOADING
+========================================================= */
+
+function enableFormLoading() {
+
+    document.querySelectorAll(
+        "form"
+    ).forEach(
+        function (form) {
+
+            form.addEventListener(
+                "submit",
+                function () {
+
+                    const button =
+                        form.querySelector(
+                            'button[type="submit"]'
+                        );
+
+                    if (!button) {
+                        return;
+                    }
+
+                    if (
+                        button.dataset.loading ===
+                        "true"
+                    ) {
+                        return;
+                    }
+
+                    button.dataset.loading =
+                        "true";
+
+                    button.dataset.originalText =
+                        button.innerHTML;
+
+                    button.innerHTML =
+                        "⏳ Надсилання...";
+
+                }
+            );
+
+        }
+    );
+}
+
+
+/* =========================================================
+   FADE IN
+========================================================= */
+
+function enableScrollAnimations() {
+
+    const elements =
+        document.querySelectorAll(
+            ".card, .review-card, .step, .doctor-card"
+        );
+
+
+    if (!elements.length) {
+        return;
+    }
+
+
+    if (
+        !("IntersectionObserver" in window)
+    ) {
+        return;
+    }
+
+
+    const observer =
+        new IntersectionObserver(
+            function (entries) {
+
+                entries.forEach(
+                    function (entry) {
+
+                        if (
+                            entry.isIntersecting
+                        ) {
+
+                            entry.target.classList.add(
+                                "visible"
+                            );
+
+                            observer.unobserve(
+                                entry.target
+                            );
+                        }
+
+                    }
+                );
+
+            },
+            {
+                threshold: 0.12
+            }
+        );
+
+
+    elements.forEach(
+        function (element) {
+
+            observer.observe(
+                element
+            );
+
+        }
+    );
+}
+
+
+/* =========================================================
+   GLOBAL INIT
+========================================================= */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        setActivePage();
+
+        enableSmoothScroll();
+
+        enableButtonEffects();
+
+        createScrollTopButton();
+
+        protectPhoneLinks();
+
+        enableFormLoading();
+
+        enableScrollAnimations();
+
+    }
+);

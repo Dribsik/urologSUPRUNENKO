@@ -1,79 +1,234 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Урологічний кабінет лікаря Супруненка</title>
+
+    <title>Урологічний кабінет лікаря Супруненка — Полтава</title>
+
+    <meta
+        name="description"
+        content="Урологічний кабінет лікаря Супруненка у Полтаві. Діагностика, лікування та профілактика урологічних захворювань."
+    >
+
     <link rel="stylesheet" href="style.css">
 </head>
 
+
 <body>
 
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
 <header>
+
     <div class="container header">
 
         <a href="index.html" class="logo">
-            <div class="logo-icon">⚕</div>
-            <div>
-                <h1>Урологічний кабінет</h1>
-                <p>лікаря Супруненка</p>
+
+            <div class="logo-icon">
+                ⚕
             </div>
+
+            <div class="logo-text">
+
+                <h1>
+                    Урологічний кабінет
+                </h1>
+
+                <p>
+                    лікаря Супруненка
+                </p>
+
+            </div>
+
         </a>
 
+
         <nav>
-            <a href="index.html" class="active">Головна</a>
-            <a href="ceny.html">Ціни</a>
-            <a href="fotogalereya.html">Фотогалерея</a>
-            <a href="vidguky.html">Відгуки</a>
-            <a href="kontakty.html">Контакти</a>
-            <a href="ai.html" class="ai-button">🤖 ІІ-помічник</a>
-            <a href="zapis.html" class="appointment-button">📅 Запис</a>
-            <a href="kabinet.html" class="cabinet-button" id="cabinetLink">
+
+            <a href="index.html" class="active">
+                Головна
+            </a>
+
+            <a href="ceny.html">
+                Ціни
+            </a>
+
+            <a href="fotogalereya.html">
+                Фотогалерея
+            </a>
+
+            <a href="vidguky.html">
+                Відгуки
+            </a>
+
+            <a href="kontakty.html">
+                Контакти
+            </a>
+
+            <a href="ai.html" class="ai-button">
+                🤖 ІІ-помічник
+            </a>
+
+            <a href="zapis.html" class="appointment-button">
+                📅 Запис
+            </a>
+
+            <a
+                href="kabinet.html"
+                class="cabinet-button"
+                id="cabinetLink"
+            >
                 👤 Кабінет
             </a>
-            <button class="theme-toggle" id="themeToggle" type="button">🌙</button>
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Змінити тему"
+            >
+                🌙
+            </button>
+
         </nav>
 
     </div>
+
 </header>
 
 
-<section class="hero">
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero home-hero">
 
     <div class="container hero-content">
 
+
         <div class="hero-text">
 
-            <p class="small-title">УРОЛОГІЧНИЙ КАБІНЕТ</p>
+            <span class="hero-badge">
+                🩺 УРОЛОГІЧНИЙ КАБІНЕТ · ПОЛТАВА
+            </span>
 
             <h2>
-                Діагностика, лікування<br>
-                та профілактика
+                Професійна допомога
+                <span>вашому здоров'ю</span>
             </h2>
 
             <p>
-                Професійна допомога при захворюваннях
-                сечостатевої системи у чоловіків та жінок.
+                Діагностика, лікування та профілактика
+                захворювань сечостатевої системи
+                у чоловіків та жінок.
             </p>
 
-            <a href="zapis.html" class="button">
-                Записатися на консультацію
-            </a>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="zapis.html"
+                    class="button hero-main-button"
+                >
+                    📅 Записатися на консультацію
+                    <span>→</span>
+                </a>
+
+                <a
+                    href="tel:+380509022563"
+                    class="hero-phone"
+                >
+                    📞
+                    <span>
+                        <small>Зателефонувати</small>
+                        +38 (050) 902-25-63
+                    </span>
+                </a>
+
+            </div>
+
+
+            <div class="hero-trust">
+
+                <div>
+                    <strong>30+</strong>
+                    <span>років досвіду</span>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <span>Індивідуальний підхід</span>
+                </div>
+
+                <div>
+                    <strong>Полтава</strong>
+                    <span>вул. Чорновола 2Б</span>
+                </div>
+
+            </div>
 
         </div>
 
+
+
+        <!-- DOCTOR -->
 
         <div class="doctor-card">
 
-            <div class="doctor-icon">
-                <img src="Dosent.jpeg" alt="Лікар Супруненко">
+            <div class="doctor-photo">
+
+                <img
+                    src="Dosent.jpeg"
+                    alt="Лікар Супруненко Сергій"
+                >
+
+                <div class="doctor-status">
+                    ✓
+                </div>
+
             </div>
 
-            <h3>Супруненко Сергій</h3>
 
-            <p>Лікар-уролог першої категорії</p>
+            <div class="doctor-info">
 
-            <span>Понад 30 років досвіду</span>
+                <span>
+                    ЛІКАР-УРOЛОГ
+                </span>
+
+                <h3>
+                    Супруненко Сергій
+                </h3>
+
+                <p>
+                    Лікар-уролог першої категорії
+                </p>
+
+                <div class="doctor-experience">
+                    <strong>
+                        30+
+                    </strong>
+
+                    <span>
+                        років професійного досвіду
+                    </span>
+                </div>
+
+            </div>
+
+
+            <a
+                href="kontakty.html"
+                class="doctor-link"
+            >
+                Про лікаря
+                <span>→</span>
+            </a>
 
         </div>
 
@@ -82,31 +237,178 @@
 </section>
 
 
-<section class="info">
+
+<!-- =========================================================
+     QUICK INFO
+========================================================= -->
+
+<section class="home-quick-info">
+
+    <div class="container quick-info-grid">
+
+
+        <div class="quick-info-card">
+
+            <div class="quick-icon">
+                📍
+            </div>
+
+            <div>
+
+                <span>
+                    АДРЕСА
+                </span>
+
+                <strong>
+                    Полтава
+                </strong>
+
+                <p>
+                    вул. Чорновола 2Б
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="quick-info-card">
+
+            <div class="quick-icon">
+                📞
+            </div>
+
+            <div>
+
+                <span>
+                    ТЕЛЕФОН
+                </span>
+
+                <strong>
+                    +38 (050) 902-25-63
+                </strong>
+
+                <p>
+                    Зателефонуйте для консультації
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="quick-info-card">
+
+            <div class="quick-icon">
+                📅
+            </div>
+
+            <div>
+
+                <span>
+                    ОНЛАЙН-ЗАПИС
+                </span>
+
+                <strong>
+                    Зручна форма запису
+                </strong>
+
+                <p>
+                    Оберіть бажану дату та час
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     SYMPTOMS
+========================================================= -->
+
+<section class="info home-section">
 
     <div class="container">
 
-        <h2 class="section-title">
-            Коли варто звернутися до уролога?
-        </h2>
+        <div class="section-heading-modern">
 
-        <p class="center-text">
-            Не варто відкладати відвідування лікаря.
-            Своєчасна діагностика допомагає швидше
-            визначити проблему та підібрати необхідне лікування.
-        </p>
+            <span>
+                КОЛИ ВАРТО ЗВЕРНУТИСЯ
+            </span>
+
+            <h2>
+                Не відкладайте турботу
+                про своє здоров'я
+            </h2>
+
+            <p>
+                Якщо ви помітили один або декілька
+                з цих симптомів, варто звернутися
+                до лікаря для консультації.
+            </p>
+
+        </div>
+
 
         <div class="symptoms">
 
-            <div>✓ Біль під час сечовипускання</div>
-            <div>✓ Часті позиви до сечовипускання</div>
-            <div>✓ Біль у нирках або нижній частині живота</div>
-            <div>✓ Кров у сечі</div>
-            <div>✓ Біль або набряк яєчок</div>
-            <div>✓ Проблеми з потенцією</div>
-            <div>✓ Безпліддя</div>
-            <div>✓ Імпотенція</div>
-            <div>✓ Імпотенція</div>
+            <div>
+                <span>✓</span>
+                Біль під час сечовипускання
+            </div>
+
+            <div>
+                <span>✓</span>
+                Часті позиви до сечовипускання
+            </div>
+
+            <div>
+                <span>✓</span>
+                Біль у нирках або нижній частині живота
+            </div>
+
+            <div>
+                <span>✓</span>
+                Кров у сечі
+            </div>
+
+            <div>
+                <span>✓</span>
+                Біль або набряк яєчок
+            </div>
+
+            <div>
+                <span>✓</span>
+                Проблеми з потенцією
+            </div>
+
+            <div>
+                <span>✓</span>
+                Проблеми із зачаттям
+            </div>
+
+            <div>
+                <span>✓</span>
+                Дискомфорт у сечостатевій системі
+            </div>
+
+        </div>
+
+
+        <div class="section-action">
+
+            <a
+                href="zapis.html"
+                class="button"
+            >
+                Записатися на консультацію
+                <span>→</span>
+            </a>
 
         </div>
 
@@ -115,36 +417,137 @@
 </section>
 
 
-<section class="services">
+
+<!-- =========================================================
+     SERVICES
+========================================================= -->
+
+<section class="services home-section">
 
     <div class="container">
 
-        <h2 class="section-title">Наші напрямки</h2>
+        <div class="section-heading-modern center">
+
+            <span>
+                НАПРЯМКИ РОБОТИ
+            </span>
+
+            <h2>
+                З чим ми допомагаємо
+            </h2>
+
+            <p>
+                Консультація, діагностика та лікування
+                урологічних захворювань.
+            </p>
+
+        </div>
+
 
         <div class="cards">
 
-            <div class="card">
-                <div class="card-icon">🩺</div>
-                <h3>Простатит</h3>
-                <p>Діагностика та лікування захворювань простати.</p>
+
+            <div class="card modern-service-card">
+
+                <div class="card-icon">
+                    🩺
+                </div>
+
+                <span class="service-number">
+                    01
+                </span>
+
+                <h3>
+                    Простатит
+                </h3>
+
+                <p>
+                    Діагностика та лікування
+                    захворювань передміхурової залози.
+                </p>
+
+                <a href="zapis.html">
+                    Записатися →
+                </a>
+
             </div>
 
-            <div class="card">
-                <div class="card-icon">🔬</div>
-                <h3>Діагностика</h3>
-                <p>Сучасні методи обстеження та лабораторна діагностика.</p>
+
+            <div class="card modern-service-card">
+
+                <div class="card-icon">
+                    🔬
+                </div>
+
+                <span class="service-number">
+                    02
+                </span>
+
+                <h3>
+                    Діагностика
+                </h3>
+
+                <p>
+                    Сучасні методи обстеження
+                    та лабораторна діагностика.
+                </p>
+
+                <a href="zapis.html">
+                    Записатися →
+                </a>
+
             </div>
 
-            <div class="card">
-                <div class="card-icon">💧</div>
-                <h3>Цистит</h3>
-                <p>Допомога при захворюваннях сечового міхура.</p>
+
+            <div class="card modern-service-card">
+
+                <div class="card-icon">
+                    💧
+                </div>
+
+                <span class="service-number">
+                    03
+                </span>
+
+                <h3>
+                    Цистит
+                </h3>
+
+                <p>
+                    Допомога при захворюваннях
+                    сечового міхура.
+                </p>
+
+                <a href="zapis.html">
+                    Записатися →
+                </a>
+
             </div>
 
-            <div class="card">
-                <div class="card-icon">⚕</div>
-                <h3>Сечокам'яна хвороба</h3>
-                <p>Діагностика та лікування каменів сечовидільної системи.</p>
+
+            <div class="card modern-service-card">
+
+                <div class="card-icon">
+                    ⚕
+                </div>
+
+                <span class="service-number">
+                    04
+                </span>
+
+                <h3>
+                    Сечокам'яна хвороба
+                </h3>
+
+                <p>
+                    Діагностика та лікування каменів
+                    сечовидільної системи.
+                </p>
+
+                <a href="zapis.html">
+                    Записатися →
+                </a>
+
             </div>
 
         </div>
@@ -154,36 +557,104 @@
 </section>
 
 
-<section class="how-it-works">
+
+<!-- =========================================================
+     HOW IT WORKS
+========================================================= -->
+
+<section class="how-it-works home-section">
 
     <div class="container">
 
-        <h2 class="section-title">Як проходить запис?</h2>
+        <div class="section-heading-modern center">
+
+            <span>
+                ПРОСТИЙ ПРОЦЕС
+            </span>
+
+            <h2>
+                Як проходить запис?
+            </h2>
+
+            <p>
+                Всього декілька кроків до консультації.
+            </p>
+
+        </div>
+
 
         <div class="steps">
 
-            <div class="step">
-                <div class="step-number">1</div>
-                <h3>Заповніть форму</h3>
-                <p>Вкажіть свої контактні дані та бажаний час.</p>
-            </div>
 
             <div class="step">
-                <div class="step-number">2</div>
-                <h3>Заявка надходить лікарю</h3>
-                <p>Ми отримуємо інформацію про вашу заявку.</p>
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <h3>
+                    Заповніть форму
+                </h3>
+
+                <p>
+                    Вкажіть свої контактні дані
+                    та бажану дату.
+                </p>
+
             </div>
 
-            <div class="step">
-                <div class="step-number">3</div>
-                <h3>Підтвердження</h3>
-                <p>З вами зв'яжуться для підтвердження запису.</p>
-            </div>
 
             <div class="step">
-                <div class="step-number">4</div>
-                <h3>Консультація</h3>
-                <p>Ви приходите на прийом у погоджений час.</p>
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <h3>
+                    Заявка надходить лікарю
+                </h3>
+
+                <p>
+                    Ми отримуємо інформацію
+                    про вашу заявку.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <h3>
+                    Підтвердження
+                </h3>
+
+                <p>
+                    З вами зв'яжуться
+                    для підтвердження.
+                </p>
+
+            </div>
+
+
+            <div class="step">
+
+                <div class="step-number">
+                    04
+                </div>
+
+                <h3>
+                    Консультація
+                </h3>
+
+                <p>
+                    Ви приходите на прийом
+                    у погоджений час.
+                </p>
+
             </div>
 
         </div>
@@ -193,82 +664,197 @@
 </section>
 
 
-<section class="reviews">
+
+<!-- =========================================================
+     REVIEWS
+========================================================= -->
+
+<section class="reviews home-section">
 
     <div class="container">
 
-        <h2 class="section-title">
-            Відгуки наших пацієнтів
-        </h2>
+        <div class="section-heading-modern center">
 
-        <p class="center-text">
-            Дякуємо пацієнтам за довіру та добрі слова.
-        </p>
+            <span>
+                ВІДГУКИ
+            </span>
+
+            <h2>
+                Довіра наших пацієнтів
+            </h2>
+
+            <p>
+                Дякуємо пацієнтам за довіру
+                та добрі слова.
+            </p>
+
+        </div>
+
 
         <div class="reviews-grid">
 
+
             <div class="review-card">
-                <div class="review-stars">★★★★★</div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
                 <p class="review-text">
                     Дуже уважний та професійний лікар.
-                    Все доступно пояснив та відповів на всі запитання.
-                    Дякую за допомогу!
+                    Все доступно пояснив та відповів
+                    на всі запитання. Дякую за допомогу!
                 </p>
+
                 <div class="review-author">
-                    <strong>Олександр</strong>
-                    <span>Пацієнт</span>
+
+                    <div class="review-avatar">
+                        О
+                    </div>
+
+                    <div>
+                        <strong>
+                            Олександр
+                        </strong>
+
+                        <span>
+                            Пацієнт
+                        </span>
+                    </div>
+
                 </div>
+
             </div>
 
+
             <div class="review-card">
-                <div class="review-stars">★★★★★</div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
                 <p class="review-text">
-                    Залишився задоволений лікар приїхав додому,
+                    Залишився задоволений.
+                    Лікар приїхав додому,
                     поставив катетер. Дуже дякую лікарю.
                 </p>
+
                 <div class="review-author">
-                    <strong>Андрій</strong>
-                    <span>Пацієнт</span>
+
+                    <div class="review-avatar">
+                        А
+                    </div>
+
+                    <div>
+                        <strong>
+                            Андрій
+                        </strong>
+
+                        <span>
+                            Пацієнт
+                        </span>
+                    </div>
+
                 </div>
+
             </div>
 
+
             <div class="review-card">
-                <div class="review-stars">★★★★★</div>
+
+                <div class="review-stars">
+                    ★★★★★
+                </div>
+
                 <p class="review-text">
                     Дякую лікарю за уважне ставлення
-                    та професійний підхід. Рекомендую!
+                    та професійний підхід.
+                    Рекомендую!
                 </p>
+
                 <div class="review-author">
-                    <strong>Ірина</strong>
-                    <span>Пацієнтка</span>
+
+                    <div class="review-avatar">
+                        І
+                    </div>
+
+                    <div>
+                        <strong>
+                            Ірина
+                        </strong>
+
+                        <span>
+                            Пацієнтка
+                        </span>
+
+                    </div>
+
                 </div>
+
             </div>
 
         </div>
 
+
+        <div class="reviews-button">
+
+            <a
+                href="vidguky.html"
+                class="secondary-button"
+            >
+                Переглянути всі відгуки →
+            </a>
+
+        </div>
+
     </div>
-    
 
 </section>
 
 
-<section class="appointment">
+
+<!-- =========================================================
+     CTA
+========================================================= -->
+
+<section class="appointment home-appointment">
 
     <div class="container appointment-box">
 
-        <div>
-            <h2>Потрібна консультація?</h2>
-            <p>Запишіться онлайн або зателефонуйте нам.</p>
+        <div class="appointment-content">
+
+            <span>
+                ПОТРІБНА КОНСУЛЬТАЦІЯ?
+            </span>
+
+            <h2>
+                Подбайте про своє здоров'я
+                вже сьогодні
+            </h2>
+
+            <p>
+                Запишіться онлайн або зателефонуйте
+                нам для уточнення деталей.
+            </p>
+
         </div>
+
 
         <div class="appointment-buttons">
 
-            <a href="zapis.html" class="appointment-button">
+            <a
+                href="zapis.html"
+                class="appointment-button"
+            >
                 📅 Записатися
+                <span>→</span>
             </a>
 
-            <a href="tel:+380509022563" class="phone">
-                +38 (050) 902-25-63
+            <a
+                href="tel:+380509022563"
+                class="phone"
+            >
+                📞 +38 (050) 902-25-63
             </a>
 
         </div>
@@ -277,53 +863,126 @@
 
 </section>
 
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
 
 <footer>
 
     <div class="container">
 
-        <p>© 2026 Урологічний кабінет лікаря Супруненка</p>
-        <p>м. Полтава, вул. Чорновола 2Б</p>
+        <div class="footer-content">
+
+            <div>
+
+                <strong>
+                    Урологічний кабінет
+                </strong>
+
+                <p>
+                    лікаря Супруненка
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <p>
+                    © 2026
+                </p>
+
+                <p>
+                    м. Полтава · вул. Чорновола 2Б
+                </p>
+
+            </div>
+
+        </div>
 
     </div>
 
 </footer>
 
 
+
+<!-- =========================================================
+     FLOATING BUTTONS
+========================================================= -->
+
 <div class="floating-buttons">
 
-    <a href="zapis.html" class="floating-button">
-        📅 <span>Запис</span>
+    <a
+        href="zapis.html"
+        class="floating-button"
+    >
+        📅
+        <span>
+            Запис
+        </span>
     </a>
 
-    <a href="tel:+380509022563" class="floating-button">
-        📞 <span>Зателефонувати</span>
+    <a
+        href="tel:+380509022563"
+        class="floating-button"
+    >
+        📞
+        <span>
+            Зателефонувати
+        </span>
     </a>
 
 </div>
 
 
-<div class="cookie-banner" id="cookieBanner">
+
+<!-- =========================================================
+     COOKIE
+========================================================= -->
+
+<div
+    class="cookie-banner"
+    id="cookieBanner"
+>
 
     <div class="cookie-text">
-        <strong>🍪 Використання файлів cookie</strong>
+
+        <strong>
+            🍪 Використання файлів cookie
+        </strong>
+
         <p>
             Ми використовуємо cookie для збереження
             налаштувань сайту та покращення роботи.
         </p>
+
     </div>
 
+
     <div class="cookie-buttons">
-        <button id="acceptCookies" class="cookie-accept">
+
+        <button
+            id="acceptCookies"
+            class="cookie-accept"
+            type="button"
+        >
             Прийняти
         </button>
 
-        <button id="rejectCookies" class="cookie-reject">
+        <button
+            id="rejectCookies"
+            class="cookie-reject"
+            type="button"
+        >
             Відхилити
         </button>
+
     </div>
 
 </div>
+
 
 
 <script src="script.js"></script>
