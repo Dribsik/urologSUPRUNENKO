@@ -1,158 +1,717 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ціни — Урологічний Кабінет</title>
-    <link rel="stylesheet" href="style.css">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Ціни — Урологічний кабінет лікаря Супруненка</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
 </head>
+
+
 <body>
 
-<header>
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="site-header">
+
     <div class="container header">
-        <div class="logo">
-            <div class="logo-icon">⚕</div>
-            <div>
-                <h1>Урологічний Кабінет</h1>
-                <p>лікаря Супруненка</p>
+
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="logo"
+        >
+
+            <div class="logo-icon">
+                ⚕
             </div>
-        </div>
+
+            <div>
+
+                <h1>
+                    Урологічний кабінет
+                </h1>
+
+                <p>
+                    лікаря Супруненка
+                </p>
+
+            </div>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
 
         <nav>
-            <a href="index.html">Головна</a>
-            <a href="ceny.html" class="active">Ціни</a>
-            <a href="fotogalereya.html">Фотогалерея</a>
-            <a href="kontakty.html">Контакти</a>
+
+            <a href="index.html">
+                Головна
+            </a>
+
+            <a href="poslugy.html">
+                Послуги
+            </a>
+
+            <a
+                href="ceny.html"
+                class="active"
+            >
+                Ціни
+            </a>
+
+            <a href="fotogalereya.html">
+                Фотогалерея
+            </a>
+
+            <a href="vidguky.html">
+                Відгуки
+            </a>
+
+            <a href="kontakty.html">
+                Контакти
+            </a>
+
+
+            <a
+                href="ai.html"
+                class="ai-button"
+            >
+                🤖 ІІ-помічник
+            </a>
+
+
+            <a
+                href="zapis.html"
+                class="appointment-button"
+            >
+                📅 Запис
+            </a>
+
+
+            <a
+                href="kabinet.html"
+                class="cabinet-button"
+            >
+                👤 Кабінет
+            </a>
+
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Змінити тему"
+            >
+                🌙
+            </button>
+
         </nav>
+
+
+        <!-- MOBILE MENU -->
+
+        <button
+            class="mobile-menu"
+            id="mobileMenu"
+            type="button"
+            aria-label="Відкрити меню"
+        >
+            ☰
+        </button>
+
+
     </div>
-    <script>
-const themeToggle = document.getElementById("themeToggle");
-const savedTheme = localStorage.getItem("theme");
 
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    themeToggle.textContent = "☀️";
-}
-
-themeToggle.addEventListener("click", () => {
-    document.body.classList.toggle("dark-mode");
-    const dark = document.body.classList.contains("dark-mode");
-    localStorage.setItem("theme", dark ? "dark" : "light");
-    themeToggle.textContent = dark ? "☀️" : "🌙";
-});
-
-const cookieBanner = document.getElementById("cookieBanner");
-const cookieChoice = localStorage.getItem("cookieChoice");
-
-if (cookieChoice) cookieBanner.classList.add("hidden");
-
-document.getElementById("acceptCookies").addEventListener("click", () => {
-    localStorage.setItem("cookieChoice", "accepted");
-    cookieBanner.classList.add("hidden");
-});
-
-document.getElementById("rejectCookies").addEventListener("click", () => {
-    localStorage.setItem("cookieChoice", "rejected");
-    cookieBanner.classList.add("hidden");
-});
-</script>
 </header>
 
+
+
+<!-- =========================================================
+     PAGE HEADER
+========================================================= -->
+
 <section class="page-header">
+
     <div class="container">
-        <h2>Ціни на послуги</h2>
-        <p>Урологічного Кабінету</p>
+
+        <h2>
+            Ціни на послуги
+        </h2>
+
+        <p>
+            Урологічного кабінету лікаря Супруненка
+        </p>
+
     </div>
+
 </section>
 
+
+
+<!-- =========================================================
+     PRICES
+========================================================= -->
+
 <section class="prices">
+
     <div class="container">
 
+
         <table>
+
             <thead>
+
                 <tr>
-                    <th>№</th>
-                    <th>Найменування</th>
-                    <th>Ціна, грн.</th>
+
+                    <th>
+                        №
+                    </th>
+
+                    <th>
+                        Найменування
+                    </th>
+
+                    <th>
+                        Ціна, грн.
+                    </th>
+
                 </tr>
+
             </thead>
 
+
             <tbody>
+
+
+                <!-- ПРИЙОМ -->
+
                 <tr class="category">
-                    <td colspan="3">Прийом</td>
+
+                    <td colspan="3">
+                        Прийом
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>1</td>
-                    <td>Прийом лікаря-уролога</td>
-                    <td>400</td>
+
+                    <td>
+                        1
+                    </td>
+
+                    <td>
+                        Прийом лікаря-уролога
+                    </td>
+
+                    <td>
+                        400
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>2</td>
-                    <td>Призначення схеми лікування</td>
-                    <td>200</td>
+
+                    <td>
+                        2
+                    </td>
+
+                    <td>
+                        Призначення схеми лікування
+                    </td>
+
+                    <td>
+                        200
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>3</td>
-                    <td>Прийом лікаря + УЗД</td>
-                    <td>800</td>
+
+                    <td>
+                        3
+                    </td>
+
+                    <td>
+                        Прийом лікаря + УЗД
+                    </td>
+
+                    <td>
+                        800
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>4</td>
-                    <td>Виклик лікаря додому</td>
-                    <td>від 800</td>
+
+                    <td>
+                        4
+                    </td>
+
+                    <td>
+                        Виклик лікаря додому
+                    </td>
+
+                    <td>
+                        від 800
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>5</td>
-                    <td>Консультація + УЗД вдома</td>
-                    <td>1000</td>
+
+                    <td>
+                        5
+                    </td>
+
+                    <td>
+                        Консультація + УЗД вдома
+                    </td>
+
+                    <td>
+                        1000
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>6</td>
-                    <td>УЗД діагностика</td>
-                    <td>600</td>
+
+                    <td>
+                        6
+                    </td>
+
+                    <td>
+                        УЗД діагностика
+                    </td>
+
+                    <td>
+                        600
+                    </td>
+
                 </tr>
 
-               
+
+
+                <!-- ЛІКУВАННЯ -->
+
                 <tr class="category">
-                    <td colspan="3">Лікування</td>
+
+                    <td colspan="3">
+                        Лікування
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>12</td>
-                    <td>Цистоскопія</td>
-                    <td>3000</td>
+
+                    <td>
+                        12
+                    </td>
+
+                    <td>
+                        Цистоскопія
+                    </td>
+
+                    <td>
+                        3000
+                    </td>
+
                 </tr>
+
 
                 <tr>
-                    <td>13</td>
-                    <td>Та іннші лікування можете дізнатися за телефоном +380509022563</td>
-                    <td>За телефоном</td>
+
+                    <td>
+                        13
+                    </td>
+
+                    <td>
+                        Інші види лікування
+                    </td>
+
+                    <td>
+                        За телефоном
+                    </td>
+
                 </tr>
 
-              
+
             </tbody>
+
         </table>
 
+
+
+        <!-- NOTICE -->
+
         <div class="notice">
-            <strong>Увага!</strong>
-            Точну вартість лікування та послуг уточнюйте за телефоном центру.
+
+            <strong>
+                Увага!
+            </strong>
+
+            Точну вартість лікування та послуг
+            уточнюйте за телефоном центру.
+
+            <br>
+
+            <a href="tel:+380509022563">
+                📞 +380 50 902 25 63
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h3>
+                Урологічний кабінет
+            </h3>
+
+            <p>
+                лікаря Супруненка
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <p>
+                📍 м. Полтава, вул. Чорновола 2Б
+            </p>
+
+            <p>
+                © 2026 Урологічний кабінет
+            </p>
+
         </div>
 
     </div>
-</section>
 
-<footer>
-    <div class="container">
-        <p>© 2026 Урологічний кабінет лікаря Супруненка</p>
-        <p>м. Полтава, вул. Чорновола 2Б, Біля швидко друк</p>
-    </div>
 </footer>
 
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+"use strict";
+
+
+/* =========================================================
+   THEME
+========================================================= */
+
+const themeToggle =
+    document.getElementById("themeToggle");
+
+
+function loadTheme() {
+
+    const savedTheme =
+        localStorage.getItem("theme");
+
+    const isDark =
+        savedTheme === "dark";
+
+
+    document.body.classList.toggle(
+        "dark-mode",
+        isDark
+    );
+
+
+    if (themeToggle) {
+
+        themeToggle.textContent =
+            isDark ? "☀️" : "🌙";
+
+    }
+
+}
+
+
+loadTheme();
+
+
+if (themeToggle) {
+
+    themeToggle.addEventListener(
+        "click",
+        function () {
+
+            const isDark =
+                document.body.classList.toggle(
+                    "dark-mode"
+                );
+
+
+            localStorage.setItem(
+                "theme",
+                isDark ? "dark" : "light"
+            );
+
+
+            themeToggle.textContent =
+                isDark ? "☀️" : "🌙";
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+const nav =
+    document.querySelector("nav");
+
+
+if (
+    mobileMenu &&
+    nav
+) {
+
+    mobileMenu.addEventListener(
+        "click",
+        function () {
+
+            nav.classList.toggle(
+                "mobile-open"
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   ACTIVE PAGE
+========================================================= */
+
+function setActivePage() {
+
+    const currentPage =
+        window.location.pathname
+            .split("/")
+            .pop() || "index.html";
+
+
+    document
+        .querySelectorAll("nav a")
+        .forEach(
+            function (link) {
+
+                const href =
+                    link.getAttribute("href");
+
+
+                if (!href) {
+                    return;
+                }
+
+
+                if (
+                    href === currentPage
+                ) {
+
+                    link.classList.add(
+                        "active"
+                    );
+
+                }
+
+            }
+        );
+
+}
+
+
+setActivePage();
+
+
+
+/* =========================================================
+   COOKIE
+========================================================= */
+
+const cookieBanner =
+    document.getElementById("cookieBanner");
+
+const acceptCookies =
+    document.getElementById("acceptCookies");
+
+const rejectCookies =
+    document.getElementById("rejectCookies");
+
+
+if (
+    cookieBanner &&
+    localStorage.getItem("cookieChoice")
+) {
+
+    cookieBanner.classList.add(
+        "hidden"
+    );
+
+}
+
+
+if (acceptCookies) {
+
+    acceptCookies.addEventListener(
+        "click",
+        function () {
+
+            localStorage.setItem(
+                "cookieChoice",
+                "accepted"
+            );
+
+
+            if (cookieBanner) {
+
+                cookieBanner.classList.add(
+                    "hidden"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+if (rejectCookies) {
+
+    rejectCookies.addEventListener(
+        "click",
+        function () {
+
+            localStorage.setItem(
+                "cookieChoice",
+                "rejected"
+            );
+
+
+            if (cookieBanner) {
+
+                cookieBanner.classList.add(
+                    "hidden"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   BUTTON EFFECT
+========================================================= */
+
+document
+    .querySelectorAll(
+        "button, .appointment-button, .ai-button, .cabinet-button"
+    )
+    .forEach(
+        function (button) {
+
+            button.addEventListener(
+                "mousedown",
+                function () {
+
+                    button.classList.add(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+
+            button.addEventListener(
+                "mouseup",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+
+            button.addEventListener(
+                "mouseleave",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+        }
+    );
+
+</script>
+
+
 </body>
+
 </html>
