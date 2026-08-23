@@ -2,7 +2,6 @@
 <html lang="uk">
 
 <head>
-
     <meta charset="UTF-8">
 
     <meta
@@ -10,13 +9,16 @@
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>Особистий кабінет — Урологічний кабінет</title>
+    <title>Особистий кабінет — Урологічний кабінет Супруненка</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
 <header>
 
@@ -26,7 +28,7 @@
 
             <div class="logo-icon">⚕</div>
 
-            <div>
+            <div class="logo-text">
                 <h1>Урологічний кабінет</h1>
                 <p>лікаря Супруненка</p>
             </div>
@@ -56,6 +58,7 @@
             <a
                 href="kabinet.html"
                 class="cabinet-button active"
+                id="cabinetLink"
             >
                 👤 Кабінет
             </a>
@@ -64,6 +67,7 @@
                 class="theme-toggle"
                 id="themeToggle"
                 type="button"
+                aria-label="Змінити тему"
             >
                 🌙
             </button>
@@ -75,219 +79,568 @@
 </header>
 
 
+<!-- =====================================================
+     PAGE HEADER
+===================================================== -->
+
 <section class="page-header">
 
     <div class="container">
 
-        <h2>👤 Особистий кабінет</h2>
+        <div class="cabinet-hero-content">
 
-        <p>
-            Керуйте своїми контактними даними
-            та записами
-        </p>
+            <div>
+
+                <span class="hero-kicker">
+                    ОСОБИСТИЙ ПРОСТІР ПАЦІЄНТА
+                </span>
+
+                <h2>
+                    Особистий кабінет
+                </h2>
+
+                <p>
+                    Керуйте своїми даними, записами
+                    та майбутніми візитами в одному місці.
+                </p>
+
+            </div>
+
+            <div class="hero-medical-icon">
+                ✦
+            </div>
+
+        </div>
 
     </div>
 
 </section>
 
 
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
 <main class="cabinet-page">
 
     <div class="container">
 
-        <!-- НЕАВТОРИЗОВАНИЙ -->
 
-        <div
+        <!-- =================================================
+             AUTH / CREATE PROFILE
+        ================================================== -->
+
+        <section
             class="cabinet-auth"
             id="authBlock"
         >
+
+            <div class="auth-decoration">
+                <span>+</span>
+            </div>
 
             <div class="cabinet-icon">
                 👤
             </div>
 
-            <h2>Створіть свій профіль</h2>
+            <span class="section-label">
+                ПОЧАТОК РОБОТИ
+            </span>
+
+            <h2>
+                Створіть особистий профіль
+            </h2>
 
             <p>
-                Збережіть свої контактні дані,
-                щоб швидше заповнювати форму запису.
+                Збережіть контактні дані один раз,
+                щоб надалі швидше записуватися
+                на прийом.
             </p>
 
 
             <form id="profileForm">
 
-                <label for="profileName">
-                    Ім'я та прізвище
-                </label>
+                <div class="form-row">
 
-                <input
-                    id="profileName"
-                    type="text"
-                    placeholder="Наприклад: Олександр Петренко"
-                    required
-                >
+                    <div class="form-field">
 
+                        <label for="profileName">
+                            Ім'я та прізвище
+                        </label>
 
-                <label for="profilePhone">
-                    Номер телефону
-                </label>
+                        <input
+                            id="profileName"
+                            type="text"
+                            placeholder="Олександр Петренко"
+                            autocomplete="name"
+                            required
+                        >
 
-                <input
-                    id="profilePhone"
-                    type="tel"
-                    placeholder="+380..."
-                    required
-                >
+                    </div>
 
 
-                <label for="profileEmail">
-                    Email
-                </label>
+                    <div class="form-field">
 
-                <input
-                    id="profileEmail"
-                    type="email"
-                    placeholder="example@gmail.com"
-                >
+                        <label for="profilePhone">
+                            Номер телефону
+                        </label>
+
+                        <input
+                            id="profilePhone"
+                            type="tel"
+                            placeholder="+380 00 000 00 00"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label for="profileEmail">
+                        Email
+                        <span>необов'язково</span>
+                    </label>
+
+                    <input
+                        id="profileEmail"
+                        type="email"
+                        placeholder="example@gmail.com"
+                        autocomplete="email"
+                    >
+
+                </div>
 
 
                 <button
                     type="submit"
                     class="appointment-submit"
                 >
-                    ✨ Створити профіль
+                    Створити профіль
+                    <span>→</span>
                 </button>
 
             </form>
 
-        </div>
+        </section>
 
 
-        <!-- АВТОРИЗОВАНИЙ -->
+        <!-- =================================================
+             DASHBOARD
+        ================================================== -->
 
         <div
             class="cabinet-dashboard hidden"
             id="dashboard"
         >
 
-            <div class="cabinet-welcome">
 
-                <div class="user-avatar">
-                    👤
-                </div>
+            <!-- =================================================
+                 WELCOME
+            ================================================== -->
 
-                <div>
+            <section class="cabinet-welcome">
 
-                    <span>Вітаємо!</span>
+                <div class="welcome-main">
 
-                    <h2 id="userName">
-                        Користувач
-                    </h2>
-
-                    <p>
-                        Ваш особистий кабінет
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="cabinet-grid">
-
-
-                <!-- ПРОФІЛЬ -->
-
-                <div class="cabinet-card">
-
-                    <div class="cabinet-card-icon">
+                    <div
+                        class="user-avatar"
+                        id="userAvatar"
+                    >
                         👤
                     </div>
 
-                    <h3>Мої дані</h3>
+                    <div class="welcome-text">
 
-                    <div class="profile-info">
+                        <span>
+                            ВАШ ОСОБИСТИЙ КАБІНЕТ
+                        </span>
 
-                        <div>
-                            <span>Ім'я</span>
-                            <strong id="displayName">—</strong>
-                        </div>
+                        <h2>
+                            Вітаємо,
+                            <strong id="userName">
+                                Користувач
+                            </strong>
+                        </h2>
 
-                        <div>
-                            <span>Телефон</span>
-                            <strong id="displayPhone">—</strong>
-                        </div>
-
-                        <div>
-                            <span>Email</span>
-                            <strong id="displayEmail">—</strong>
-                        </div>
+                        <p>
+                            Тут ви можете керувати своїми
+                            записами та контактною інформацією.
+                        </p>
 
                     </div>
-
-                    <button
-                        class="secondary-button"
-                        id="editProfile"
-                    >
-                        ✏️ Редагувати
-                    </button>
 
                 </div>
 
 
-                <!-- ЗАПИС -->
+                <a
+                    href="zapis.html"
+                    class="welcome-action"
+                >
+                    <span>+</span>
+                    Новий запис
+                </a>
 
-                <div class="cabinet-card">
+            </section>
 
-                    <div class="cabinet-card-icon">
-                        📅
+
+            <!-- =================================================
+                 STATISTICS BANNERS
+            ================================================== -->
+
+            <section class="cabinet-stats">
+
+                <!-- TOTAL -->
+
+                <div class="cabinet-stat">
+
+                    <div class="cabinet-stat-icon">
+                        ◷
                     </div>
 
-                    <h3>Запис на прийом</h3>
+                    <div class="cabinet-stat-content">
 
-                    <p class="cabinet-description">
-                        Заповніть форму онлайн,
-                        і лікар зв'яжеться з вами
-                        для підтвердження.
-                    </p>
+                        <strong
+                            class="cabinet-stat-number"
+                            id="totalAppointments"
+                        >
+                            0
+                        </strong>
+
+                        <span class="cabinet-stat-title">
+                            Всього записів
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPCOMING -->
+
+                <div class="cabinet-stat">
+
+                    <div class="cabinet-stat-icon">
+                        ↗
+                    </div>
+
+                    <div class="cabinet-stat-content">
+
+                        <strong
+                            class="cabinet-stat-number"
+                            id="upcomingAppointments"
+                        >
+                            0
+                        </strong>
+
+                        <span class="cabinet-stat-title">
+                            Майбутніх прийомів
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRMED -->
+
+                <div class="cabinet-stat">
+
+                    <div class="cabinet-stat-icon">
+                        ✓
+                    </div>
+
+                    <div class="cabinet-stat-content">
+
+                        <strong
+                            class="cabinet-stat-number"
+                            id="confirmedAppointments"
+                        >
+                            0
+                        </strong>
+
+                        <span class="cabinet-stat-title">
+                            Підтверджених
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 NEXT VISIT BANNER
+            ================================================== -->
+
+            <section class="next-visit-banner">
+
+                <div class="next-visit-header">
+
+                    <div class="next-visit-title">
+
+                        <span>
+                            НАЙБЛИЖЧИЙ ВІЗИТ
+                        </span>
+
+                        <h3>
+                            Ваш наступний прийом
+                        </h3>
+
+                    </div>
+
 
                     <a
                         href="zapis.html"
-                        class="appointment-submit cabinet-link"
+                        class="new-appointment-button"
                     >
-                        📅 Записатися
+                        + Новий запис
                     </a>
 
                 </div>
 
 
-                <!-- ІНФОРМАЦІЯ -->
+                <!--
+                    ВАЖНО:
+                    ID сохраняем для script.js
+                -->
 
-                <div class="cabinet-card">
+                <div
+                    id="nextAppointmentContent"
+                    class="empty-visit"
+                >
 
-                    <div class="cabinet-card-icon">
-                        🏥
+                    <div class="empty-visit-icon">
+                        📅
                     </div>
 
-                    <h3>Кабінет лікаря</h3>
+                    <div class="empty-visit-content">
+
+                        <strong>
+                            ВІЗИТІВ ПОКИ НЕМАЄ
+                        </strong>
+
+                        <p>
+                            Плануйте наступний прийом
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 CABINET CARDS
+            ================================================== -->
+
+            <div class="cabinet-grid">
+
+
+                <!-- PROFILE -->
+
+                <section class="cabinet-card profile-card">
+
+                    <div class="card-top">
+
+                        <div class="cabinet-card-icon">
+                            👤
+                        </div>
+
+                        <span class="card-number">
+                            01
+                        </span>
+
+                    </div>
+
+                    <span class="card-label">
+                        ПРОФІЛЬ
+                    </span>
+
+                    <h3>
+                        Мої дані
+                    </h3>
 
                     <p class="cabinet-description">
-                        Урологічний кабінет
-                        лікаря Супруненка.
+                        Ваші контактні дані для швидкого
+                        оформлення запису.
                     </p>
 
-                    <div class="clinic-mini">
 
-                        <span>📍</span>
+                    <div class="profile-info">
 
-                        <div>
-                            <strong>Полтава</strong>
-                            <small>
-                                вул. Чорновола 2Б
-                            </small>
+                        <div class="profile-row">
+
+                            <span>
+                                Ім'я
+                            </span>
+
+                            <strong id="displayName">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-row">
+
+                            <span>
+                                Телефон
+                            </span>
+
+                            <strong id="displayPhone">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-row">
+
+                            <span>
+                                Email
+                            </span>
+
+                            <strong id="displayEmail">
+                                Не вказано
+                            </strong>
+
                         </div>
 
                     </div>
+
+
+                    <button
+                        class="secondary-button"
+                        id="editProfile"
+                        type="button"
+                    >
+                        ✏️ Редагувати дані
+                    </button>
+
+                </section>
+
+
+                <!-- NEW APPOINTMENT -->
+
+                <section class="cabinet-card appointment-card">
+
+                    <div class="card-top">
+
+                        <div class="cabinet-card-icon">
+                            📅
+                        </div>
+
+                        <span class="card-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <span class="card-label">
+                        ОНЛАЙН-ЗАПИС
+                    </span>
+
+                    <h3>
+                        Новий запис
+                    </h3>
+
+                    <p class="cabinet-description">
+                        Оберіть зручну дату та час
+                        для консультації лікаря.
+                    </p>
+
+
+                    <div class="mini-feature">
+
+                        <span>✓</span>
+
+                        <p>
+                            Дані профілю підставляться
+                            автоматично
+                        </p>
+
+                    </div>
+
+
+                    <div class="mini-feature">
+
+                        <span>✓</span>
+
+                        <p>
+                            Заявка зберігається
+                            у вашому кабінеті
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="zapis.html"
+                        class="appointment-submit cabinet-link"
+                    >
+                        Записатися на прийом
+                        <span>→</span>
+                    </a>
+
+                </section>
+
+
+                <!-- CLINIC -->
+
+                <section class="cabinet-card clinic-card">
+
+                    <div class="card-top">
+
+                        <div class="cabinet-card-icon">
+                            ✚
+                        </div>
+
+                        <span class="card-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <span class="card-label">
+                        МЕДИЧНИЙ КАБІНЕТ
+                    </span>
+
+                    <h3>
+                        Лікар Супруненко
+                    </h3>
+
+                    <p class="cabinet-description">
+                        Урологічний кабінет
+                        у місті Полтава.
+                    </p>
+
+
+                    <div class="clinic-mini">
+
+                        <div class="clinic-mini-icon">
+                            📍
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Полтава
+                            </strong>
+
+                            <small>
+                                вул. Чорновола 2Б
+                            </small>
+
+                        </div>
+
+                    </div>
+
 
                     <a
                         href="tel:+380509022563"
@@ -296,52 +649,169 @@
                         📞 Зателефонувати
                     </a>
 
-                </div>
+                </section>
 
             </div>
 
 
-            <!-- РЕДАГУВАНИЕ -->
+            <!-- =================================================
+                 APPOINTMENT HISTORY BANNER
+            ================================================== -->
 
-            <div
+            <section class="appointments-banner">
+
+                <div class="appointments-banner-header">
+
+                    <div class="appointments-banner-title">
+
+                        <span>
+                            ВАШІ ПРИЙОМИ
+                        </span>
+
+                        <h3>
+                            Історія записів
+                        </h3>
+
+                        <p class="appointments-banner-description">
+                            Усі ваші заявки та прийоми
+                            знаходяться в цьому розділі.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="zapis.html"
+                        class="new-appointment-button"
+                    >
+                        + Новий запис
+                    </a>
+
+                </div>
+
+
+                <!--
+                    Реальний список записів.
+                    ID НЕ змінюємо.
+                -->
+
+                <div
+                    id="historyList"
+                    class="history-list"
+                ></div>
+
+
+                <!-- EMPTY STATE -->
+
+                <div
+                    id="emptyHistory"
+                    class="empty-appointments"
+                >
+
+                    <div class="empty-appointments-icon">
+                        📅
+                    </div>
+
+                    <div class="empty-appointments-content">
+
+                        <strong>
+                            ПОКИ ЩО ПОРОЖНЬО
+                        </strong>
+
+                        <p>
+                            Записів ще немає. Створіть перший
+                            запис на прийом, і він з'явиться тут.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 EDIT PROFILE
+            ================================================== -->
+
+            <section
                 class="edit-profile-box hidden"
                 id="editBox"
             >
 
-                <h3>✏️ Редагування профілю</h3>
+                <div class="edit-header">
+
+                    <div>
+
+                        <span>
+                            НАЛАШТУВАННЯ ПРОФІЛЮ
+                        </span>
+
+                        <h3>
+                            Редагування даних
+                        </h3>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        id="cancelEditTop"
+                        aria-label="Закрити"
+                    >
+                        ×
+                    </button>
+
+                </div>
+
 
                 <form id="editForm">
 
-                    <label for="editName">
-                        Ім'я та прізвище
-                    </label>
+                    <div class="form-row">
 
-                    <input
-                        id="editName"
-                        type="text"
-                        required
-                    >
+                        <div class="form-field">
 
+                            <label for="editName">
+                                Ім'я та прізвище
+                            </label>
 
-                    <label for="editPhone">
-                        Номер телефону
-                    </label>
+                            <input
+                                id="editName"
+                                type="text"
+                                required
+                            >
 
-                    <input
-                        id="editPhone"
-                        type="tel"
-                        required
-                    >
+                        </div>
 
 
-                    <label for="editEmail">
-                        Email
-                    </label>
+                        <div class="form-field">
 
-                    <input
-                        id="editEmail"
-                        type="email"
-                    >
+                            <label for="editPhone">
+                                Номер телефону
+                            </label>
+
+                            <input
+                                id="editPhone"
+                                type="tel"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-field">
+
+                        <label for="editEmail">
+                            Email
+                        </label>
+
+                        <input
+                            id="editEmail"
+                            type="email"
+                        >
+
+                    </div>
 
 
                     <div class="edit-buttons">
@@ -350,7 +820,7 @@
                             type="submit"
                             class="appointment-submit"
                         >
-                            💾 Зберегти
+                            💾 Зберегти зміни
                         </button>
 
                         <button
@@ -365,15 +835,24 @@
 
                 </form>
 
+            </section>
+
+
+            <!-- =================================================
+                 LOGOUT
+            ================================================== -->
+
+            <div class="logout-area">
+
+                <button
+                    class="logout-button"
+                    id="logoutButton"
+                    type="button"
+                >
+                    Вийти з особистого кабінету
+                </button>
+
             </div>
-
-
-            <button
-                class="logout-button"
-                id="logoutButton"
-            >
-                🚪 Вийти з кабінету
-            </button>
 
         </div>
 
@@ -382,17 +861,41 @@
 </main>
 
 
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
 <footer>
 
     <div class="container">
 
-        <p>
-            © 2026 Урологічний кабінет лікаря Супруненка
-        </p>
+        <div class="footer-content">
 
-        <p>
-            м. Полтава, вул. Чорновола 2Б
-        </p>
+            <div>
+
+                <strong>
+                    Урологічний кабінет
+                </strong>
+
+                <p>
+                    лікаря Супруненка
+                </p>
+
+            </div>
+
+            <div>
+
+                <p>
+                    © 2026
+                </p>
+
+                <p>
+                    Полтава · вул. Чорновола 2Б
+                </p>
+
+            </div>
+
+        </div>
 
     </div>
 
