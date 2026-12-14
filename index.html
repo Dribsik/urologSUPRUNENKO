@@ -1,1401 +1,1576 @@
+
 <!DOCTYPE html>
 <html lang="uk">
-
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta charset="UTF-8">
+<title>Урологічний кабінет лікаря Супруненка — Полтава</title>
+<meta name="description" content="Урологічний кабінет лікаря Супруненка Сергія Миколайовича у Полтаві. Консультація, діагностика та лікування урологічних захворювань.">
+<meta name="theme-color" content="#080d16">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+<link rel="stylesheet" href="style.css">
 
-    <title>
-        Урологічний кабінет лікаря Супруненка — Полтава
-    </title>
+<style>
+/* =========================================
+   PREMIUM WINTER HOME PAGE
+========================================= */
 
-    <meta
-        name="description"
-        content="Урологічний кабінет лікаря Супруненка у Полтаві. Консультація, діагностика, лікування та профілактика урологічних захворювань."
-    >
+:root {
+    --home-bg: #080d16;
+    --home-card: #101a29;
+    --home-card2: #142238;
+    --home-text: #f4f7fc;
+    --home-muted: #a8b5c8;
+    --home-blue: #168bd1;
+    --home-red: #d21f3c;
+    --home-border: rgba(255,255,255,.09);
+}
 
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
+html {
+    scroll-behavior: smooth;
+}
 
+body {
+    background: var(--home-bg);
+    color: var(--home-text);
+}
+
+body:not(.dark-mode) {
+    background: var(--home-bg);
+    color: var(--home-text);
+}
+
+body.dark-mode {
+    background: var(--home-bg);
+    color: var(--home-text);
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Header */
+
+.site-header {
+    background: rgba(8,13,22,.94);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--home-border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-header .logo-text h1,
+.site-header .logo-text p {
+    color: var(--home-text);
+}
+
+.site-header nav a {
+    transition: .25s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a.active {
+    color: #42b7ff;
+}
+
+/* Winter background */
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(22,139,209,.17), transparent 45%),
+        radial-gradient(ellipse at 85% 80%, rgba(210,31,60,.12), transparent 40%),
+        linear-gradient(135deg,#080d16,#101c2e 55%,#080d16);
+    padding: 100px 0 85px;
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: .22;
+    background-image:
+        radial-gradient(circle,white 1px,transparent 1.5px);
+    background-size: 45px 45px;
+    animation: snowBackground 18s linear infinite;
+}
+
+@keyframes snowBackground {
+    from { background-position: 0 0; }
+    to { background-position: 90px 180px; }
+}
+
+.snow-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 999;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: white;
+    opacity: .75;
+    user-select: none;
+    animation: snowfall linear infinite;
+    text-shadow: 0 0 8px rgba(255,255,255,.5);
+}
+
+@keyframes snowfall {
+    to {
+        transform: translate3d(40px,110vh,0) rotate(360deg);
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #8ed5ff;
+    background: rgba(22,139,209,.13);
+    border: 1px solid rgba(22,139,209,.3);
+    padding: 10px 17px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    margin-bottom: 25px;
+}
+
+.hero-text h2 {
+    color: white;
+    font-size: clamp(38px,5vw,65px);
+    line-height: 1.1;
+    font-weight: 850;
+    margin: 0 0 25px;
+}
+
+.hero-text h2 span {
+    display: block;
+    background: linear-gradient(90deg,#36b8ff,#78d6ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-text > p {
+    color: #b6c4d7;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 570px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.hero-main-button,
+.button {
+    background: linear-gradient(110deg,#087dc0,#159ee8);
+    color: white !important;
+    border: none;
+    border-radius: 13px;
+    padding: 16px 23px;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 10px 30px rgba(22,139,209,.22);
+    transition: .3s;
+}
+
+.hero-main-button:hover,
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(22,139,209,.35);
+}
+
+.hero-phone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero-phone small {
+    display: block;
+    color: #91a4bc;
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+.hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.hero-trust div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hero-trust strong {
+    color: #55c3ff;
+    font-size: 23px;
+}
+
+.hero-trust span {
+    color: #a9b8ca;
+    font-size: 12px;
+}
+
+/* Doctor card */
+
+.doctor-card {
+    position: relative;
+    background: linear-gradient(145deg,rgba(25,43,66,.96),rgba(12,23,38,.98));
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 25px;
+    padding: 24px;
+    box-shadow: 0 25px 70px rgba(0,0,0,.35);
+    overflow: hidden;
+}
+
+.doctor-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    right: -100px;
+    top: -100px;
+    background: rgba(22,139,209,.2);
+    filter: blur(60px);
+}
+
+.doctor-photo {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 17px;
+    background: #1b2b40;
+}
+
+.doctor-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+.doctor-status {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    background: #16a36a;
+    color: white;
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 4px solid #142238;
+    font-weight: 900;
+}
+
+.doctor-info {
+    position: relative;
+    padding: 22px 5px 10px;
+}
+
+.doctor-info > span {
+    color: #55c3ff;
+    font-size: 11px;
+    letter-spacing: 1.7px;
+    font-weight: 900;
+}
+
+.doctor-info h3 {
+    color: white;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.doctor-info p {
+    color: #b2c0d2;
+    margin: 0;
+}
+
+.doctor-experience {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(22,139,209,.1);
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.doctor-experience strong {
+    color: #55c3ff;
+    font-size: 28px;
+}
+
+.doctor-experience span {
+    color: #bdc9d8;
+    font-size: 12px;
+}
+
+.doctor-link {
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 5px 3px;
+    color: #65c9ff;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+/* Quick information */
+
+.home-quick-info {
+    position: relative;
+    z-index: 3;
+    margin-top: -1px;
+    background: #0b1422;
+    padding: 28px 0;
+    border-top: 1px solid var(--home-border);
+    border-bottom: 1px solid var(--home-border);
+}
+
+.quick-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.quick-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid var(--home-border);
+    border-radius: 15px;
+    background: #101d2e;
+    transition: .3s;
+}
+
+.quick-info-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(22,139,209,.5);
+}
+
+.quick-icon {
+    min-width: 47px;
+    height: 47px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    background: rgba(22,139,209,.14);
+    font-size: 21px;
+}
+
+.quick-info-card span {
+    display: block;
+    color: #65c9ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.quick-info-card strong {
+    display: block;
+    color: white;
+    font-size: 14px;
+}
+
+.quick-info-card p {
+    color: #9cacc1;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+/* General sections */
+
+.home-section,
+.info,
+.services,
+.reviews,
+.how-it-works {
+    background: #080d16;
+    padding: 85px 0;
+}
+
+.section-heading-modern {
+    max-width: 720px;
+    margin-bottom: 42px;
+}
+
+.section-heading-modern.center {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-heading-modern > span {
+    color: #55c3ff;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.section-heading-modern h2 {
+    color: white;
+    font-size: clamp(28px,4vw,42px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-heading-modern p {
+    color: #9eafc3;
+    line-height: 1.8;
+}
+
+/* Symptoms */
+
+.symptoms {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 13px;
+}
+
+.symptoms > div {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px;
+    border: 1px solid var(--home-border);
+    border-radius: 12px;
+    background: #101a29;
+    color: #d9e3f0;
+    transition: .25s;
+}
+
+.symptoms > div:hover {
+    border-color: #168bd1;
+    transform: translateX(4px);
+}
+
+.symptoms > div span {
+    display: grid;
+    place-items: center;
+    min-width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: rgba(22,163,106,.15);
+    color: #45d99b;
+    font-weight: 900;
+}
+
+.section-action {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(22,139,209,.5);
+    border-radius: 12px;
+    padding: 15px 22px;
+    color: #68caff !important;
+    text-decoration: none;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.secondary-button:hover {
+    background: rgba(22,139,209,.12);
+    transform: translateY(-3px);
+}
+
+/* Services */
+
+.services {
+    background: #0b1422;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.modern-service-card {
+    position: relative;
+    background: linear-gradient(145deg,#142238,#0e1929);
+    border: 1px solid var(--home-border);
+    border-radius: 17px;
+    padding: 25px;
+    min-height: 255px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.modern-service-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(22,139,209,.6);
+    box-shadow: 0 18px 40px rgba(0,0,0,.2);
+}
+
+.card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: rgba(22,139,209,.15);
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.service-number {
+    position: absolute;
+    right: 20px;
+    top: 23px;
+    color: rgba(255,255,255,.15);
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.modern-service-card h3 {
+    color: white;
+    font-size: 19px;
+}
+
+.modern-service-card p {
+    color: #a8b7ca;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.modern-service-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #5cc5ff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* Steps */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.step {
+    background: #101a29;
+    border: 1px solid var(--home-border);
+    border-radius: 16px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+    border-color: #168bd1;
+}
+
+.step-number {
+    color: #55c3ff;
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.step h3 {
+    color: white;
+    font-size: 17px;
+}
+
+.step p {
+    color: #a8b7ca;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* AI preview */
+
+.home-ai-preview {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px;
+    border-radius: 22px;
+    border: 1px solid rgba(22,139,209,.35);
+    background:
+        radial-gradient(circle at 10% 50%,rgba(22,139,209,.18),transparent 45%),
+        linear-gradient(120deg,#12243a,#101a29);
+}
+
+.home-ai-icon {
+    min-width: 75px;
+    height: 75px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    background: rgba(22,139,209,.18);
+    font-size: 37px;
+}
+
+.home-ai-content {
+    flex: 1;
+}
+
+.home-ai-content > span {
+    color: #55c3ff;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.home-ai-content h2 {
+    color: white;
+    font-size: 24px;
+    margin: 9px 0;
+}
+
+.home-ai-content p {
+    color: #a8b7ca;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Reviews */
+
+.reviews {
+    background: #0b1422;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.review-card {
+    background: #101d2e;
+    border: 1px solid var(--home-border);
+    border-radius: 17px;
+    padding: 25px;
+}
+
+.review-stars {
+    color: #ffc857;
+    letter-spacing: 3px;
+    font-size: 17px;
+}
+
+.review-text {
+    color: #c1cede;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 95px;
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid var(--home-border);
+    padding-top: 17px;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(22,139,209,.18);
+    color: #6bcaff;
+    font-weight: 900;
+}
+
+.review-author strong {
+    display: block;
+    color: white;
+    font-size: 13px;
+}
+
+.review-author span {
+    color: #8fa2b9;
+    font-size: 11px;
+}
+
+.reviews-button {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Appointment */
+
+.home-appointment {
+    padding: 65px 0;
+    background:
+        radial-gradient(ellipse at 90% 50%,rgba(210,31,60,.15),transparent 40%),
+        #080d16;
+}
+
+.appointment-box {
+    background: linear-gradient(115deg,#12243a,#101a29);
+    border: 1px solid rgba(22,139,209,.3);
+    border-radius: 22px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.appointment-content > span {
+    color: #55c3ff;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.appointment-content h2 {
+    color: white;
+    font-size: clamp(25px,3vw,36px);
+    margin: 12px 0;
+}
+
+.appointment-content p {
+    color: #a8b7ca;
+    line-height: 1.7;
+}
+
+.appointment-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 210px;
+}
+
+.appointment-buttons .phone {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    background: #050910;
+    border-top: 1px solid var(--home-border);
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-content strong {
+    color: white;
+}
+
+.footer-content p {
+    color: #96a8bd;
+    font-size: 13px;
+}
+
+/* Floating buttons */
+
+.floating-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 25px;
+    z-index: 900;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.floating-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 17px;
+    background: #087fc1;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 7px 25px rgba(0,0,0,.3);
+    font-size: 13px;
+    font-weight: 800;
+    transition: .25s;
+}
+
+.floating-button:hover {
+    transform: translateY(-3px);
+}
+
+/* Cookie banner */
+
+.cookie-banner {
+    position: fixed;
+    z-index: 2000;
+    left: 20px;
+    bottom: 20px;
+    max-width: 470px;
+    width: calc(100% - 40px);
+    padding: 20px;
+    background: #17263b;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 17px;
+    box-shadow: 0 15px 50px rgba(0,0,0,.4);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-between;
+    transition: .3s;
+}
+
+.cookie-banner.cookie-hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+}
+
+.cookie-text strong {
+    color: white;
+}
+
+.cookie-text p {
+    color: #a8b7ca;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.cookie-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.cookie-buttons button {
+    padding: 10px 15px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 700;
+    border: none;
+}
+
+.cookie-accept {
+    background: #168bd1;
+    color: white;
+}
+
+.cookie-reject {
+    background: #293b52;
+    color: white;
+}
+
+/* Mobile */
+
+@media(max-width:1000px) {
+    .hero-content {
+        grid-template-columns: 1fr .8fr;
+        gap: 30px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .quick-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width:760px) {
+    .home-hero {
+        padding: 65px 0 55px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h2 {
+        font-size: 39px;
+    }
+
+    .doctor-card {
+        max-width: 450px;
+        width: 100%;
+        margin: 15px auto 0;
+    }
+
+    .doctor-photo {
+        height: 300px;
+    }
+
+    .symptoms {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-ai-preview {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .appointment-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 27px;
+    }
+
+    .appointment-buttons {
+        width: 100%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .floating-buttons {
+        right: 10px;
+        bottom: 12px;
+    }
+
+    .floating-button {
+        padding: 12px;
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+    }
+
+    .floating-button span {
+        display: none;
+    }
+
+    .cookie-banner {
+        left: 10px;
+        bottom: 10px;
+        width: calc(100% - 20px);
+    }
+}
+
+@media(max-width:480px) {
+    .cards,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-trust {
+        gap: 18px;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-main-button {
+        text-align: center;
+    }
+
+    .doctor-info h3 {
+        font-size: 21px;
+    }
+
+    .section-action {
+        flex-direction: column;
+    }
+
+    .section-action a {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
 </head>
 
+<body class="dark-mode">
 
-<body>
-
-
-<!-- =========================================================
-     HEADER
-========================================================= -->
+<!-- Snow -->
+<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
 
 <header class="site-header">
-
     <div class="container header">
 
-        <a
-            href="index.html"
-            class="logo"
-        >
-
-            <div class="logo-icon">
-                ⚕
-            </div>
-
+        <a href="index.html" class="logo">
+            <div class="logo-icon">⚕</div>
             <div class="logo-text">
-
-                <h1>
-                    Урологічний кабінет
-                </h1>
-
-                <p>
-                    лікаря Супруненка
-                </p>
-
+                <h1>Урологічний кабінет</h1>
+                <p>лікаря Супруненка</p>
             </div>
-
         </a>
 
-
-        <nav>
-
-            <a
-                href="index.html"
-                class="active"
-            >
-                Головна
-            </a>
-
-            <a href="poslugy.html">
-                Послуги
-            </a>
-
-            <a href="ceny.html">
-                Ціни
-            </a>
-
-            <a href="fotogalereya.html">
-                Фотогалерея
-            </a>
-
-            <a href="vidguky.html">
-                Відгуки
-            </a>
-
-            <a href="kontakty.html">
-                Контакти
-            </a>
-
-            <a
-                href="ai.html"
-                class="ai-button"
-            >
-                🤖 ІІ-помічник
-            </a>
-
-            <a
-                href="zapis.html"
-                class="appointment-button"
-            >
-                📅 Запис
-            </a>
-
-            <a
-                href="kabinet.html"
-                class="cabinet-button"
-            >
-                👤 Кабінет
-            </a>
-
-            <button
-                class="theme-toggle"
-                id="themeToggle"
-                type="button"
-                aria-label="Змінити тему"
-            >
-                🌙
-            </button>
-
+        <nav id="mainNav">
+            <a href="index.html" class="active">Головна</a>
+            <a href="poslugy.html">Послуги</a>
+            <a href="ceny.html">Ціни</a>
+            <a href="fotogalereya.html">Фотогалерея</a>
+            <a href="vidguky.html">Відгуки</a>
+            <a href="kontakty.html">Контакти</a>
+            <a href="ai.html" class="ai-button">🤖 ІІ-помічник</a>
+            <a href="zapis.html" class="appointment-button">📅 Запис</a>
+            <a href="kabinet.html" class="cabinet-button">👤 Кабінет</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Змінити тему">☀️</button>
         </nav>
 
-
-        <button
-            class="mobile-menu"
-            id="mobileMenu"
-            type="button"
-            aria-label="Відкрити меню"
-        >
-            ☰
-        </button>
-
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
     </div>
-
 </header>
-
-
-
-<!-- =========================================================
-     MAIN
-========================================================= -->
 
 <main>
 
-
-<!-- =========================================================
-     HERO
-========================================================= -->
-
+<!-- HERO -->
 <section class="hero home-hero">
-
     <div class="container hero-content">
 
-
         <div class="hero-text">
-
-            <span class="hero-badge">
-                🩺 УРОЛОГІЧНИЙ КАБІНЕТ · ПОЛТАВА
-            </span>
-
+            <span class="hero-badge">❄️ УРОЛОГІЧНИЙ КАБІНЕТ · ПОЛТАВА</span>
 
             <h2>
                 Професійна допомога
-
-                <span>
-                    вашому здоров'ю
-                </span>
+                <span>вашому здоров'ю</span>
             </h2>
 
-
             <p>
-                Консультація, діагностика, лікування
-                та профілактика захворювань
-                сечостатевої системи.
+                Консультація, діагностика, лікування та профілактика
+                захворювань сечостатевої системи.
+                Уважне ставлення та індивідуальний підхід до кожного пацієнта.
             </p>
-
 
             <div class="hero-buttons">
-
-                <a
-                    href="zapis.html"
-                    class="button hero-main-button"
-                >
-                    📅 Записатися на консультацію
-                    <span>→</span>
+                <a href="zapis.html" class="button hero-main-button">
+                    📅 Записатися на консультацію →
                 </a>
 
-
-                <a
-                    href="tel:+380509022563"
-                    class="hero-phone"
-                >
-
+                <a href="tel:+380509022563" class="hero-phone">
                     📞
-
                     <span>
-
-                        <small>
-                            Зателефонувати
-                        </small>
-
+                        <small>Зателефонувати</small>
                         +38 (050) 902-25-63
-
                     </span>
-
                 </a>
-
             </div>
-
 
             <div class="hero-trust">
-
                 <div>
-
-                    <strong>
-                        30+
-                    </strong>
-
-                    <span>
-                        років досвіду
-                    </span>
-
+                    <strong>30+</strong>
+                    <span>років досвіду</span>
                 </div>
-
-
                 <div>
-
-                    <strong>
-                        ✓
-                    </strong>
-
-                    <span>
-                        Індивідуальний підхід
-                    </span>
-
+                    <strong>✓</strong>
+                    <span>Індивідуальний підхід</span>
                 </div>
-
-
                 <div>
-
-                    <strong>
-                        Полтава
-                    </strong>
-
-                    <span>
-                        вул. Чорновола 2Б
-                    </span>
-
+                    <strong>Полтава</strong>
+                    <span>вул. Чорновола 2Б</span>
                 </div>
-
             </div>
-
         </div>
-
-
-
-        <!-- =================================================
-             DOCTOR
-        ================================================== -->
 
         <div class="doctor-card">
-
             <div class="doctor-photo">
-
-                <img
-                    src="Dosent.jpeg"
-                    alt="Лікар Супруненко Сергій"
-                >
-
-                <div class="doctor-status">
-                    ✓
-                </div>
-
+                <img src="Dosent.jpeg" alt="Супруненко Сергій Миколайович — лікар-уролог" loading="eager">
+                <div class="doctor-status">✓</div>
             </div>
-
 
             <div class="doctor-info">
-
-                <span>
-                    ЛІКАР-УРOЛОГ
-                </span>
-
-                <h3>
-                    Супруненко Сергій
-                </h3>
-
-                <p>
-                    Лікар-уролог першої категорії
-                </p>
-
+                <span>ДОЦЕНТ · КАНДИДАТ МЕДИЧНИХ НАУК</span>
+                <h3>Супруненко Сергій Миколайович</h3>
+                <p>Лікар-уролог</p>
 
                 <div class="doctor-experience">
-
-                    <strong>
-                        30+
-                    </strong>
-
-                    <span>
-                        років професійного досвіду
-                    </span>
-
+                    <strong>30+</strong>
+                    <span>років професійного досвіду</span>
                 </div>
-
             </div>
 
-
-            <a
-                href="kontakty.html"
-                class="doctor-link"
-            >
-                Про лікаря
-                <span>→</span>
+            <a href="kontakty.html" class="doctor-link">
+                Більше про лікаря <span>→</span>
             </a>
-
         </div>
 
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     QUICK INFO
-========================================================= -->
-
+<!-- QUICK INFO -->
 <section class="home-quick-info">
-
     <div class="container quick-info-grid">
 
-
         <div class="quick-info-card">
-
-            <div class="quick-icon">
-                📍
-            </div>
-
+            <div class="quick-icon">📍</div>
             <div>
-
-                <span>
-                    АДРЕСА
-                </span>
-
-                <strong>
-                    Полтава
-                </strong>
-
-                <p>
-                    вул. Чорновола 2Б
-                </p>
-
+                <span>АДРЕСА</span>
+                <strong>Полтава</strong>
+                <p>вул. Чорновола 2Б</p>
             </div>
-
         </div>
 
-
         <div class="quick-info-card">
-
-            <div class="quick-icon">
-                📞
-            </div>
-
+            <div class="quick-icon">📞</div>
             <div>
-
-                <span>
-                    ТЕЛЕФОН
-                </span>
-
-                <strong>
-                    +38 (050) 902-25-63
-                </strong>
-
-                <p>
-                    Зателефонуйте для консультації
-                </p>
-
+                <span>ТЕЛЕФОН</span>
+                <strong>+38 (050) 902-25-63</strong>
+                <p>Зателефонуйте для консультації</p>
             </div>
-
         </div>
 
-
         <div class="quick-info-card">
-
-            <div class="quick-icon">
-                📅
-            </div>
-
+            <div class="quick-icon">📅</div>
             <div>
-
-                <span>
-                    ОНЛАЙН-ЗАПИС
-                </span>
-
-                <strong>
-                    Зручна форма запису
-                </strong>
-
-                <p>
-                    Оберіть бажану дату та час
-                </p>
-
+                <span>ОНЛАЙН-ЗАПИС</span>
+                <strong>Зручна форма запису</strong>
+                <p>Залиште заявку на прийом</p>
             </div>
-
         </div>
 
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     SYMPTOMS
-========================================================= -->
-
+<!-- SYMPTOMS -->
 <section class="info home-section">
-
     <div class="container">
-
 
         <div class="section-heading-modern">
-
-            <span>
-                КОЛИ ВАРТО ЗВЕРНУТИСЯ
-            </span>
-
-            <h2>
-                Не відкладайте турботу
-                про своє здоров'я
-            </h2>
-
+            <span>КОЛИ ВАРТО ЗВЕРНУТИСЯ</span>
+            <h2>Не відкладайте турботу про своє здоров'я</h2>
             <p>
-                Якщо ви помітили один або декілька
-                з цих симптомів, варто звернутися
-                до лікаря для консультації.
+                Якщо ви помітили один або декілька з цих симптомів,
+                варто звернутися до лікаря для консультації.
             </p>
-
         </div>
-
 
         <div class="symptoms">
-
-            <div>
-                <span>✓</span>
-                Біль під час сечовипускання
-            </div>
-
-            <div>
-                <span>✓</span>
-                Часті позиви до сечовипускання
-            </div>
-
-            <div>
-                <span>✓</span>
-                Біль у нирках або нижній частині живота
-            </div>
-
-            <div>
-                <span>✓</span>
-                Кров у сечі
-            </div>
-
-            <div>
-                <span>✓</span>
-                Біль або набряк яєчок
-            </div>
-
-            <div>
-                <span>✓</span>
-                Проблеми з потенцією
-            </div>
-
-            <div>
-                <span>✓</span>
-                Проблеми із зачаттям
-            </div>
-
-            <div>
-                <span>✓</span>
-                Дискомфорт у сечостатевій системі
-            </div>
-
+            <div><span>✓</span>Біль під час сечовипускання</div>
+            <div><span>✓</span>Часті позиви до сечовипускання</div>
+            <div><span>✓</span>Біль у нирках або нижній частині живота</div>
+            <div><span>✓</span>Кров у сечі</div>
+            <div><span>✓</span>Біль або набряк яєчок</div>
+            <div><span>✓</span>Проблеми з потенцією</div>
+            <div><span>✓</span>Проблеми із зачаттям</div>
+            <div><span>✓</span>Дискомфорт у сечостатевій системі</div>
         </div>
 
-
         <div class="section-action">
-
-            <a
-                href="poslugy.html"
-                class="secondary-button"
-            >
-                Переглянути послуги
-                <span>→</span>
-            </a>
-
-
-            <a
-                href="zapis.html"
-                class="button"
-            >
-                Записатися на консультацію
-                <span>→</span>
-            </a>
-
+            <a href="poslugy.html" class="secondary-button">Переглянути послуги →</a>
+            <a href="zapis.html" class="button">Записатися на консультацію →</a>
         </div>
 
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     SERVICES
-========================================================= -->
-
+<!-- SERVICES -->
 <section class="services home-section">
-
     <div class="container">
 
-
         <div class="section-heading-modern center">
-
-            <span>
-                НАПРЯМКИ РОБОТИ
-            </span>
-
-            <h2>
-                Основні послуги
-            </h2>
-
-            <p>
-                Консультація, діагностика та лікування
-                урологічних захворювань.
-            </p>
-
+            <span>НАПРЯМКИ РОБОТИ</span>
+            <h2>Основні послуги</h2>
+            <p>Консультація, діагностика та лікування урологічних захворювань.</p>
         </div>
-
 
         <div class="cards">
 
-
             <div class="card modern-service-card">
-
-                <div class="card-icon">
-                    🩺
-                </div>
-
-                <span class="service-number">
-                    01
-                </span>
-
-                <h3>
-                    Простатит
-                </h3>
-
-                <p>
-                    Діагностика та лікування
-                    захворювань передміхурової залози.
-                </p>
-
-                <a href="poslugy.html">
-                    Детальніше →
-                </a>
-
+                <div class="card-icon">🩺</div>
+                <span class="service-number">01</span>
+                <h3>Простатит</h3>
+                <p>Діагностика та лікування захворювань передміхурової залози.</p>
+                <a href="poslugy.html">Детальніше →</a>
             </div>
 
-
             <div class="card modern-service-card">
-
-                <div class="card-icon">
-                    🔬
-                </div>
-
-                <span class="service-number">
-                    02
-                </span>
-
-                <h3>
-                    Діагностика
-                </h3>
-
-                <p>
-                    Сучасні методи обстеження
-                    та лабораторна діагностика.
-                </p>
-
-                <a href="poslugy.html">
-                    Детальніше →
-                </a>
-
+                <div class="card-icon">🔬</div>
+                <span class="service-number">02</span>
+                <h3>Діагностика</h3>
+                <p>Обстеження та діагностичні процедури за показаннями.</p>
+                <a href="poslugy.html">Детальніше →</a>
             </div>
 
-
             <div class="card modern-service-card">
-
-                <div class="card-icon">
-                    💧
-                </div>
-
-                <span class="service-number">
-                    03
-                </span>
-
-                <h3>
-                    Цистит
-                </h3>
-
-                <p>
-                    Допомога при захворюваннях
-                    сечового міхура.
-                </p>
-
-                <a href="poslugy.html">
-                    Детальніше →
-                </a>
-
+                <div class="card-icon">💧</div>
+                <span class="service-number">03</span>
+                <h3>Цистит</h3>
+                <p>Допомога при захворюваннях сечового міхура.</p>
+                <a href="poslugy.html">Детальніше →</a>
             </div>
 
-
             <div class="card modern-service-card">
-
-                <div class="card-icon">
-                    🫘
-                </div>
-
-                <span class="service-number">
-                    04
-                </span>
-
-                <h3>
-                    Сечокам'яна хвороба
-                </h3>
-
-                <p>
-                    Діагностика та лікування
-                    каменів сечовидільної системи.
-                </p>
-
-                <a href="poslugy.html">
-                    Детальніше →
-                </a>
-
+                <div class="card-icon">🫘</div>
+                <span class="service-number">04</span>
+                <h3>Сечокам'яна хвороба</h3>
+                <p>Діагностика та лікування каменів сечовидільної системи.</p>
+                <a href="poslugy.html">Детальніше →</a>
             </div>
 
         </div>
-
 
         <div class="section-action">
-
-            <a
-                href="poslugy.html"
-                class="button"
-            >
-                Усі послуги
-                <span>→</span>
-            </a>
-
+            <a href="poslugy.html" class="button">Усі послуги →</a>
         </div>
-
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     HOW IT WORKS
-========================================================= -->
-
+<!-- HOW IT WORKS -->
 <section class="how-it-works home-section">
-
     <div class="container">
 
-
         <div class="section-heading-modern center">
-
-            <span>
-                ПРОСТИЙ ПРОЦЕС
-            </span>
-
-            <h2>
-                Як проходить запис?
-            </h2>
-
-            <p>
-                Всього декілька кроків до консультації.
-            </p>
-
+            <span>ПРОСТИЙ ПРОЦЕС</span>
+            <h2>Як проходить запис?</h2>
+            <p>Всього декілька кроків до консультації.</p>
         </div>
-
 
         <div class="steps">
 
-
             <div class="step">
-
-                <div class="step-number">
-                    01
-                </div>
-
-                <h3>
-                    Заповніть форму
-                </h3>
-
-                <p>
-                    Вкажіть свої контактні дані
-                    та бажану дату.
-                </p>
-
+                <div class="step-number">01</div>
+                <h3>Заповніть форму</h3>
+                <p>Вкажіть свої контактні дані та бажану дату.</p>
             </div>
 
-
             <div class="step">
-
-                <div class="step-number">
-                    02
-                </div>
-
-                <h3>
-                    Заявка надходить лікарю
-                </h3>
-
-                <p>
-                    Ми отримуємо інформацію
-                    про вашу заявку.
-                </p>
-
+                <div class="step-number">02</div>
+                <h3>Надходження заявки</h3>
+                <p>Інформація про вашу заявку надходить для опрацювання.</p>
             </div>
 
-
             <div class="step">
-
-                <div class="step-number">
-                    03
-                </div>
-
-                <h3>
-                    Підтвердження
-                </h3>
-
-                <p>
-                    З вами зв'яжуться
-                    для підтвердження.
-                </p>
-
+                <div class="step-number">03</div>
+                <h3>Підтвердження</h3>
+                <p>З вами зв'яжуться для уточнення деталей.</p>
             </div>
 
-
             <div class="step">
-
-                <div class="step-number">
-                    04
-                </div>
-
-                <h3>
-                    Консультація
-                </h3>
-
-                <p>
-                    Ви приходите на прийом
-                    у погоджений час.
-                </p>
-
+                <div class="step-number">04</div>
+                <h3>Консультація</h3>
+                <p>Ви приходите на прийом у погоджений час.</p>
             </div>
 
         </div>
-
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     AI PREVIEW
-========================================================= -->
-
+<!-- AI -->
 <section class="home-section">
-
     <div class="container">
 
         <div class="home-ai-preview">
-
-
-            <div class="home-ai-icon">
-                🤖
-            </div>
-
+            <div class="home-ai-icon">🤖</div>
 
             <div class="home-ai-content">
-
-                <span>
-                    ІНТЕЛЕКТУАЛЬНИЙ ПОМІЧНИК
-                </span>
-
-                <h2>
-                    Маєте питання?
-                    Запитайте ІІ-помічника
-                </h2>
-
+                <span>ІНФОРМАЦІЙНИЙ ПОМІЧНИК</span>
+                <h2>Маєте питання? Запитайте ІІ-помічника</h2>
                 <p>
-                    Отримайте загальну інформацію
-                    про симптоми, аналізи, УЗД,
-                    підготовку до прийому та запис.
+                    Отримайте загальну інформацію про симптоми, аналізи,
+                    УЗД, підготовку до прийому та запис.
+                    Помічник не встановлює діагнози та не замінює консультацію лікаря.
                 </p>
-
             </div>
 
-
-            <a
-                href="ai.html"
-                class="button"
-            >
-                🤖 Відкрити ІІ-помічника
-                <span>→</span>
-            </a>
-
+            <a href="ai.html" class="button">🤖 Відкрити помічника →</a>
         </div>
 
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     REVIEWS
-========================================================= -->
-
+<!-- REVIEWS -->
 <section class="reviews home-section">
-
     <div class="container">
 
-
         <div class="section-heading-modern center">
-
-            <span>
-                ВІДГУКИ
-            </span>
-
-            <h2>
-                Довіра наших пацієнтів
-            </h2>
-
-            <p>
-                Дякуємо пацієнтам за довіру
-                та добрі слова.
-            </p>
-
+            <span>ВІДГУКИ</span>
+            <h2>Довіра наших пацієнтів</h2>
+            <p>Дякуємо пацієнтам за довіру та добрі слова.</p>
         </div>
-
 
         <div class="reviews-grid">
 
-
             <div class="review-card">
-
-                <div class="review-stars">
-                    ★★★★★
-                </div>
-
+                <div class="review-stars">★★★★★</div>
                 <p class="review-text">
                     Дуже уважний та професійний лікар.
-                    Все доступно пояснив та відповів
-                    на всі запитання. Дякую за допомогу!
+                    Все доступно пояснив та відповів на всі запитання.
+                    Дякую за допомогу!
                 </p>
-
                 <div class="review-author">
-
-                    <div class="review-avatar">
-                        О
-                    </div>
-
-                    <div>
-
-                        <strong>
-                            Олександр
-                        </strong>
-
-                        <span>
-                            Пацієнт
-                        </span>
-
-                    </div>
-
+                    <div class="review-avatar">О</div>
+                    <div><strong>Олександр</strong><span>Пацієнт</span></div>
                 </div>
-
             </div>
 
-
             <div class="review-card">
-
-                <div class="review-stars">
-                    ★★★★★
-                </div>
-
+                <div class="review-stars">★★★★★</div>
                 <p class="review-text">
-                    Залишився задоволений.
-                    Лікар приїхав додому,
+                    Залишився задоволений. Лікар приїхав додому,
                     поставив катетер. Дуже дякую лікарю.
                 </p>
-
                 <div class="review-author">
-
-                    <div class="review-avatar">
-                        А
-                    </div>
-
-                    <div>
-
-                        <strong>
-                            Андрій
-                        </strong>
-
-                        <span>
-                            Пацієнт
-                        </span>
-
-                    </div>
-
+                    <div class="review-avatar">А</div>
+                    <div><strong>Андрій</strong><span>Пацієнт</span></div>
                 </div>
-
             </div>
-
 
             <div class="review-card">
-
-                <div class="review-stars">
-                    ★★★★★
-                </div>
-
+                <div class="review-stars">★★★★★</div>
                 <p class="review-text">
                     Дякую лікарю за уважне ставлення
-                    та професійний підхід.
-                    Рекомендую!
+                    та професійний підхід. Рекомендую!
                 </p>
-
                 <div class="review-author">
-
-                    <div class="review-avatar">
-                        І
-                    </div>
-
-                    <div>
-
-                        <strong>
-                            Ірина
-                        </strong>
-
-                        <span>
-                            Пацієнтка
-                        </span>
-
-                    </div>
-
+                    <div class="review-avatar">І</div>
+                    <div><strong>Ірина</strong><span>Пацієнтка</span></div>
                 </div>
-
             </div>
 
         </div>
 
-
         <div class="reviews-button">
-
-            <a
-                href="vidguky.html"
-                class="secondary-button"
-            >
-                Переглянути всі відгуки →
-            </a>
-
+            <a href="vidguky.html" class="secondary-button">Переглянути всі відгуки →</a>
         </div>
 
     </div>
-
 </section>
 
-
-
-<!-- =========================================================
-     CTA
-========================================================= -->
-
+<!-- CTA -->
 <section class="appointment home-appointment">
-
     <div class="container appointment-box">
 
-
         <div class="appointment-content">
-
-            <span>
-                ПОТРІБНА КОНСУЛЬТАЦІЯ?
-            </span>
-
-            <h2>
-                Подбайте про своє здоров'я
-                вже сьогодні
-            </h2>
-
-            <p>
-                Запишіться онлайн або зателефонуйте
-                нам для уточнення деталей.
-            </p>
-
+            <span>ПОТРІБНА КОНСУЛЬТАЦІЯ?</span>
+            <h2>Подбайте про своє здоров'я вже сьогодні</h2>
+            <p>Запишіться онлайн або зателефонуйте для уточнення деталей.</p>
         </div>
 
-
         <div class="appointment-buttons">
-
-            <a
-                href="zapis.html"
-                class="appointment-button"
-            >
-                📅 Записатися
-                <span>→</span>
-            </a>
-
-            <a
-                href="tel:+380509022563"
-                class="phone"
-            >
-                📞 +38 (050) 902-25-63
-            </a>
-
+            <a href="zapis.html" class="appointment-button">📅 Записатися →</a>
+            <a href="tel:+380509022563" class="phone">📞 +38 (050) 902-25-63</a>
         </div>
 
     </div>
-
 </section>
-
 
 </main>
 
-
-
-<!-- =========================================================
-     FOOTER
-========================================================= -->
-
+<!-- FOOTER -->
 <footer>
-
     <div class="container">
-
         <div class="footer-content">
 
-
             <div>
-
-                <strong>
-                    Урологічний кабінет
-                </strong>
-
-                <p>
-                    лікаря Супруненка
-                </p>
-
+                <strong>Урологічний кабінет</strong>
+                <p>лікаря Супруненка</p>
             </div>
 
-
             <div>
-
-                <p>
-                    📍 м. Полтава
-                </p>
-
-                <p>
-                    вул. Чорновола 2Б
-                </p>
-
+                <p>📍 м. Полтава</p>
+                <p>вул. Чорновола 2Б</p>
             </div>
 
-
             <div>
-
-                <p>
-                    📞 +38 (050) 902-25-63
-                </p>
-
-                <p>
-                    © 2026
-                </p>
-
+                <p>📞 +38 (050) 902-25-63</p>
+                <p>© 2026 Усі права захищені</p>
             </div>
 
         </div>
-
     </div>
-
 </footer>
 
-
-
-<!-- =========================================================
-     FLOATING BUTTONS
-========================================================= -->
-
+<!-- FLOATING BUTTONS -->
 <div class="floating-buttons">
-
-    <a
-        href="zapis.html"
-        class="floating-button"
-    >
-        📅
-        <span>
-            Запис
-        </span>
+    <a href="zapis.html" class="floating-button" aria-label="Записатися">
+        📅 <span>Запис</span>
     </a>
-
-
-    <a
-        href="tel:+380509022563"
-        class="floating-button"
-    >
-        📞
-        <span>
-            Зателефонувати
-        </span>
+    <a href="tel:+380509022563" class="floating-button" aria-label="Зателефонувати">
+        📞 <span>Зателефонувати</span>
     </a>
-
 </div>
 
-
-
-<!-- =========================================================
-     COOKIE BANNER
-========================================================= -->
-
-<div
-    class="cookie-banner"
-    id="cookieBanner"
->
-
+<!-- COOKIE -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Налаштування cookie">
     <div class="cookie-text">
-
-        <strong>
-            🍪 Використання файлів cookie
-        </strong>
-
-        <p>
-            Ми використовуємо cookie для збереження
-            налаштувань сайту та покращення роботи.
-        </p>
-
+        <strong>🍪 Використання файлів cookie</strong>
+        <p>Ми використовуємо локальне збереження налаштувань для коректної роботи сайту.</p>
     </div>
-
 
     <div class="cookie-buttons">
-
-        <button
-            id="acceptCookies"
-            class="cookie-accept"
-            type="button"
-        >
-            Прийняти
-        </button>
-
-
-        <button
-            id="rejectCookies"
-            class="cookie-reject"
-            type="button"
-        >
-            Відхилити
-        </button>
-
+        <button id="acceptCookies" class="cookie-accept" type="button">Прийняти</button>
+        <button id="rejectCookies" class="cookie-reject" type="button">Відхилити</button>
     </div>
-
 </div>
 
-
-
-<!-- =========================================================
-     JAVASCRIPT
-========================================================= -->
-
 <script>
-
-/* =========================================================
+/* =========================================
    MOBILE MENU
-========================================================= */
+========================================= */
 
-const mobileMenu =
-    document.getElementById("mobileMenu");
-
-const nav =
-    document.querySelector("nav");
-
+const mobileMenu = document.getElementById("mobileMenu");
+const nav = document.getElementById("mainNav");
 
 if (mobileMenu && nav) {
+    mobileMenu.addEventListener("click", () => {
+        const opened = nav.classList.toggle("mobile-open");
+        mobileMenu.setAttribute("aria-expanded", String(opened));
+        mobileMenu.textContent = opened ? "✕" : "☰";
+    });
 
-    mobileMenu.addEventListener(
-        "click",
-        function () {
-
-            nav.classList.toggle(
-                "mobile-open"
-            );
-
-        }
-    );
-
+    nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            nav.classList.remove("mobile-open");
+            mobileMenu.setAttribute("aria-expanded", "false");
+            mobileMenu.textContent = "☰";
+        });
+    });
 }
 
+/* =========================================
+   DARK THEME
+   Залишаємо темну тему стандартною.
+========================================= */
 
-
-/* =========================================================
-   THEME
-========================================================= */
-
-const themeToggle =
-    document.getElementById("themeToggle");
-
+const themeToggle = document.getElementById("themeToggle");
 
 function updateThemeIcon() {
-
-    if (!themeToggle) {
-        return;
-    }
-
-    if (
-        document.body.classList.contains("dark-mode")
-    ) {
-
-        themeToggle.textContent = "☀️";
-
-    } else {
-
-        themeToggle.textContent = "🌙";
-
-    }
-
+    if (!themeToggle) return;
+    themeToggle.textContent = document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
 }
 
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "light") {
+    document.body.classList.remove("dark-mode");
+} else {
+    document.body.classList.add("dark-mode");
+}
 
 if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
 
-    themeToggle.addEventListener(
-        "click",
-        function () {
-
-            document.body.classList.toggle(
-                "dark-mode"
-            );
-
-            const theme =
-                document.body.classList.contains("dark-mode")
-                    ? "dark"
-                    : "light";
-
-            localStorage.setItem(
-                "theme",
-                theme
-            );
-
-            updateThemeIcon();
-
-        }
-    );
-
+        const theme = document.body.classList.contains("dark-mode") ? "dark" : "light";
+        localStorage.setItem("theme", theme);
+        updateThemeIcon();
+    });
 }
-
-
-const savedTheme =
-    localStorage.getItem("theme");
-
-
-if (savedTheme === "dark") {
-
-    document.body.classList.add(
-        "dark-mode"
-    );
-
-}
-
 
 updateThemeIcon();
 
+/* =========================================
+   COOKIE BANNER
+========================================= */
 
+const cookieBanner = document.getElementById("cookieBanner");
+const acceptCookies = document.getElementById("acceptCookies");
+const rejectCookies = document.getElementById("rejectCookies");
 
-/* =========================================================
-   COOKIE SYSTEM
-========================================================= */
-
-const cookieBanner =
-    document.getElementById("cookieBanner");
-
-const acceptCookies =
-    document.getElementById("acceptCookies");
-
-const rejectCookies =
-    document.getElementById("rejectCookies");
-
-
-/*
-    Перевіряємо збережений вибір.
-*/
-
-const cookieChoice =
-    localStorage.getItem("cookieChoice");
-
-
-if (cookieChoice) {
-
-    cookieBanner.style.display = "none";
-
+function closeCookieBanner(choice) {
+    localStorage.setItem("cookieChoice", choice);
+    if (cookieBanner) {
+        cookieBanner.classList.add("cookie-hidden");
+        setTimeout(() => {
+            cookieBanner.style.display = "none";
+        }, 350);
+    }
 }
 
-
-
-/* =========================================================
-   ACCEPT COOKIES
-========================================================= */
+if (cookieBanner) {
+    const choice = localStorage.getItem("cookieChoice");
+    if (choice) cookieBanner.style.display = "none";
+}
 
 if (acceptCookies) {
-
-    acceptCookies.addEventListener(
-        "click",
-        function () {
-
-            localStorage.setItem(
-                "cookieChoice",
-                "accepted"
-            );
-
-            closeCookieBanner();
-
-        }
-    );
-
+    acceptCookies.addEventListener("click", () => closeCookieBanner("accepted"));
 }
-
-
-
-/* =========================================================
-   REJECT COOKIES
-========================================================= */
 
 if (rejectCookies) {
-
-    rejectCookies.addEventListener(
-        "click",
-        function () {
-
-            localStorage.setItem(
-                "cookieChoice",
-                "rejected"
-            );
-
-            closeCookieBanner();
-
-        }
-    );
-
+    rejectCookies.addEventListener("click", () => closeCookieBanner("rejected"));
 }
 
+/* =========================================
+   WINTER SNOW
+========================================= */
 
+const snowLayer = document.getElementById("snowLayer");
 
-/* =========================================================
-   CLOSE COOKIE
-========================================================= */
+if (snowLayer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const snowCount = window.innerWidth < 600 ? 22 : 45;
 
-function closeCookieBanner() {
-
-    if (!cookieBanner) {
-        return;
+    for (let i = 0; i < snowCount; i++) {
+        const snow = document.createElement("span");
+        snow.className = "snowflake";
+        snow.textContent = Math.random() > .5 ? "❄" : "•";
+        snow.style.left = Math.random() * 100 + "%";
+        snow.style.animationDuration = (8 + Math.random() * 14) + "s";
+        snow.style.animationDelay = (-Math.random() * 20) + "s";
+        snow.style.fontSize = (7 + Math.random() * 13) + "px";
+        snowLayer.appendChild(snow);
     }
-
-    cookieBanner.classList.add(
-        "cookie-hidden"
-    );
-
-
-    setTimeout(
-        function () {
-
-            cookieBanner.style.display = "none";
-
-        },
-        350
-    );
-
 }
-
 </script>
-
-
-
-<!-- =========================================================
-     GLOBAL JAVASCRIPT
-========================================================= -->
 
 <script src="script.js"></script>
 
-
 </body>
-
 </html>
