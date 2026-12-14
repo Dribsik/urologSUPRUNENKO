@@ -7150,3 +7150,641 @@ a {
         width: 100%;
     }
 }
+
+/* =========================================================
+   🎄 DRIBSIK CHRISTMAS PREMIUM DESIGN 2026
+   Новогоднее оформление всего сайта
+========================================================= */
+
+:root {
+    --xmas-red: #e63950;
+    --xmas-green: #16845a;
+    --xmas-dark-green: #073d30;
+    --xmas-gold: #ffd778;
+    --xmas-ice: #b9eaff;
+}
+
+/* ОБЩИЙ ЗИМНИЙ ФОН */
+
+body {
+    position: relative;
+    overflow-x: hidden;
+    background-image:
+        radial-gradient(circle at 8% 12%, rgba(22,132,90,.08), transparent 25%),
+        radial-gradient(circle at 92% 35%, rgba(230,57,80,.07), transparent 28%);
+}
+
+/* =========================================================
+   ❄️ ПАДАЮЩИЙ СНЕГ
+========================================================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -100px 0 0;
+    z-index: 3000;
+    pointer-events: none;
+    opacity: .55;
+
+    background-image:
+        radial-gradient(3px 3px at 40px 60px, #fff 99%, transparent),
+        radial-gradient(2px 2px at 120px 150px, #d9f3ff 99%, transparent),
+        radial-gradient(3px 3px at 220px 80px, #fff 99%, transparent),
+        radial-gradient(2px 2px at 300px 220px, #fff 99%, transparent),
+        radial-gradient(3px 3px at 450px 130px, #d9f3ff 99%, transparent),
+        radial-gradient(2px 2px at 550px 300px, #fff 99%, transparent);
+
+    background-size: 600px 400px;
+    animation: xmasSnow 18s linear infinite;
+}
+
+@keyframes xmasSnow {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 100px 700px;
+    }
+}
+
+/* =========================================================
+   💡 НОВОГОДНЯЯ ГИРЛЯНДА В ШАПКЕ
+========================================================= */
+
+header {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 19px;
+    z-index: 5;
+    pointer-events: none;
+
+    background:
+        radial-gradient(circle, #ff5265 0 4px, transparent 5px) 0 3px / 75px 17px repeat-x,
+        radial-gradient(circle, #ffe08a 0 4px, transparent 5px) 25px 5px / 75px 17px repeat-x,
+        radial-gradient(circle, #5be3a3 0 4px, transparent 5px) 50px 3px / 75px 17px repeat-x;
+
+    filter: drop-shadow(0 0 5px rgba(255,220,130,.7));
+    animation: xmasLights 2s ease-in-out infinite alternate;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    z-index: 4;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #16845a,
+        #ffd778,
+        #e63950,
+        #16845a,
+        transparent
+    );
+    opacity: .8;
+}
+
+@keyframes xmasLights {
+    0% {
+        opacity: .65;
+        filter: brightness(.8);
+    }
+    100% {
+        opacity: 1;
+        filter: brightness(1.35) drop-shadow(0 0 7px #ffd778);
+    }
+}
+
+/* ШАПКА */
+
+.header {
+    position: relative;
+    z-index: 6;
+}
+
+nav a {
+    transition: .3s ease;
+}
+
+nav a:hover {
+    color: var(--xmas-gold) !important;
+    text-shadow: 0 0 12px rgba(255,215,120,.45);
+}
+
+/* =========================================================
+   🎄 ЛОГОТИП
+========================================================= */
+
+.logo-icon {
+    position: relative;
+    overflow: visible;
+
+    background: linear-gradient(
+        135deg,
+        #08764d,
+        #0d3e32,
+        #b51e39
+    ) !important;
+
+    border: 1px solid rgba(255,215,120,.55);
+    box-shadow:
+        0 0 20px rgba(22,132,90,.3),
+        0 0 25px rgba(230,57,80,.15);
+}
+
+.logo-icon::after {
+    content: "✦";
+    position: absolute;
+    top: -12px;
+    right: -9px;
+    color: var(--xmas-gold);
+    font-size: 17px;
+    animation: xmasTwinkle 1.8s ease-in-out infinite;
+}
+
+@keyframes xmasTwinkle {
+    0%, 100% {
+        opacity: .5;
+        transform: scale(.8) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.25) rotate(20deg);
+    }
+}
+
+/* =========================================================
+   🎅 ГЛАВНЫЙ ЭКРАН
+========================================================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 85% 15%, rgba(22,132,90,.22), transparent 30%),
+        radial-gradient(circle at 10% 90%, rgba(230,57,80,.16), transparent 32%),
+        linear-gradient(135deg, #071b19, #101a24 55%, #24121b) !important;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero::after {
+    content: "🎄";
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+    z-index: 1;
+
+    font-size: clamp(100px, 18vw, 230px);
+    opacity: .13;
+    filter: drop-shadow(0 0 25px rgba(22,132,90,.6));
+    pointer-events: none;
+    animation: xmasTree 5s ease-in-out infinite;
+}
+
+@keyframes xmasTree {
+    0%, 100% {
+        transform: rotate(-2deg) translateY(0);
+    }
+    50% {
+        transform: rotate(2deg) translateY(-9px);
+    }
+}
+
+.hero-text h2 {
+    text-shadow: 0 0 30px rgba(255,255,255,.08);
+}
+
+.hero-text h2 span {
+    color: var(--xmas-gold) !important;
+    text-shadow: 0 0 20px rgba(255,215,120,.25);
+}
+
+.small-title,
+.hero-badge {
+    color: var(--xmas-gold) !important;
+    border-color: rgba(255,215,120,.3);
+}
+
+/* =========================================================
+   🎁 КНОПКИ
+========================================================= */
+
+.button,
+.appointment-button,
+.appointment-form button,
+.new-appointment-button {
+    background: linear-gradient(
+        115deg,
+        #b91f3c,
+        #e63950,
+        #16845a
+    ) !important;
+
+    color: #fff !important;
+    border: 1px solid rgba(255,215,120,.35) !important;
+
+    box-shadow:
+        0 8px 25px rgba(185,31,60,.22),
+        0 4px 15px rgba(22,132,90,.16);
+
+    transition: .3s ease;
+}
+
+.button:hover,
+.appointment-button:hover,
+.appointment-form button:hover,
+.new-appointment-button:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 12px 30px rgba(230,57,80,.35),
+        0 0 20px rgba(255,215,120,.15);
+}
+
+/* =========================================================
+   ✨ КАРТОЧКИ
+========================================================= */
+
+.card,
+.doctor-card,
+.step,
+.review-card,
+.contact-card,
+.info-card,
+.appointment-form,
+.profile-card,
+.history-card,
+.next-appointment-card {
+    border-color: rgba(22,132,90,.3) !important;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.card:hover,
+.step:hover,
+.review-card:hover,
+.contact-card:hover,
+.info-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(255,215,120,.65) !important;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.22),
+        0 0 20px rgba(22,132,90,.12);
+}
+
+/* ЗОЛОТОЕ ПОДЧЁРКИВАНИЕ ЗАГОЛОВКОВ */
+
+.section-title {
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    margin: 14px auto 0;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #16845a,
+        #ffd778,
+        #e63950
+    );
+
+    box-shadow: 0 0 12px rgba(255,215,120,.3);
+}
+
+/* =========================================================
+   🎄 БЛОК ЗАПИСИ
+========================================================= */
+
+.appointment {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 10% 50%, rgba(22,132,90,.22), transparent 35%),
+        radial-gradient(circle at 90% 50%, rgba(230,57,80,.18), transparent 35%),
+        #101b20 !important;
+}
+
+.appointment-box {
+    border-color: rgba(255,215,120,.3);
+}
+
+.appointment-box h2::before {
+    content: "🎄 ";
+}
+
+.appointment-box h2::after {
+    content: " ✨";
+}
+
+/* =========================================================
+   ❄️ ЗАГОЛОВКИ ВНУТРЕННИХ СТРАНИЦ
+========================================================= */
+
+.page-header {
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 85% 15%, rgba(22,132,90,.18), transparent 35%),
+        radial-gradient(circle at 10% 90%, rgba(230,57,80,.12), transparent 30%),
+        var(--bg);
+}
+
+.page-header::after {
+    content: "❄";
+    position: absolute;
+    right: 7%;
+    top: 10%;
+    font-size: 95px;
+    color: rgba(255,215,120,.14);
+    pointer-events: none;
+}
+
+/* =========================================================
+   🎅 ПОДВАЛ
+========================================================= */
+
+footer {
+    position: relative;
+    overflow: hidden;
+
+    border-top: 2px solid rgba(22,132,90,.55) !important;
+
+    background:
+        radial-gradient(circle at 50% 0%, rgba(22,132,90,.18), transparent 55%),
+        #07120f !important;
+}
+
+footer::before {
+    content: "✦  ❄  ✦  🎄  ✦  ❄  ✦";
+    display: block;
+    margin-bottom: 15px;
+    color: var(--xmas-gold);
+    font-size: 19px;
+    letter-spacing: 7px;
+    opacity: .8;
+}
+
+/* =========================================================
+   🎁 ПЛАВАЮЩИЕ КНОПКИ
+========================================================= */
+
+.floating-button {
+    background: linear-gradient(
+        120deg,
+        #b91f3c,
+        #16845a
+    ) !important;
+
+    border: 1px solid rgba(255,215,120,.35);
+    box-shadow: 0 5px 20px rgba(0,0,0,.3);
+}
+
+/* =========================================================
+   🍪 COOKIE-БАННЕР
+========================================================= */
+
+.cookie-banner {
+    border-color: rgba(255,215,120,.35) !important;
+    box-shadow:
+        0 15px 50px rgba(0,0,0,.5),
+        0 0 20px rgba(22,132,90,.12);
+}
+
+.cookie-text strong {
+    color: var(--xmas-gold) !important;
+}
+
+/* =========================================================
+   🌟 ПЕРЕКЛЮЧАТЕЛЬ ТЕМЫ
+========================================================= */
+
+.theme-toggle {
+    border-color: rgba(255,215,120,.35) !important;
+    transition: .3s ease;
+}
+
+.theme-toggle:hover {
+    transform: rotate(15deg);
+    box-shadow: 0 0 15px rgba(255,215,120,.25);
+}
+
+/* =========================================================
+   ☃️ СВЕТЛАЯ ТЕМА
+========================================================= */
+
+body:not(.dark-mode) {
+    background-image:
+        radial-gradient(circle at 10% 10%, rgba(22,132,90,.07), transparent 25%),
+        radial-gradient(circle at 90% 40%, rgba(230,57,80,.05), transparent 30%);
+}
+
+body:not(.dark-mode) .hero {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(22,132,90,.13), transparent 30%),
+        radial-gradient(circle at 10% 90%, rgba(230,57,80,.09), transparent 32%),
+        linear-gradient(135deg, #eaf5ef, #f4f8fb 55%, #fff0f1) !important;
+}
+
+body:not(.dark-mode) .hero-text h2 {
+    color: #17352c;
+}
+
+body:not(.dark-mode) .hero-text h2 span {
+    color: #b51e39 !important;
+}
+
+body:not(.dark-mode) .page-header {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(22,132,90,.12), transparent 35%),
+        #f1f8f4 !important;
+}
+
+body:not(.dark-mode) .appointment {
+    background:
+        radial-gradient(circle at 10% 50%, rgba(22,132,90,.13), transparent 35%),
+        radial-gradient(circle at 90% 50%, rgba(230,57,80,.10), transparent 35%),
+        #edf6f1 !important;
+}
+
+/* =========================================================
+   📱 МОБИЛЬНАЯ ВЕРСИЯ
+========================================================= */
+
+@media (max-width: 600px) {
+    header::before {
+        height: 15px;
+        background-size: 60px 14px;
+    }
+
+    .hero::after {
+        right: -15px;
+        bottom: 5px;
+        font-size: 105px;
+        opacity: .10;
+    }
+
+    .hero {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .section-title::after {
+        width: 55px;
+    }
+
+    .card:hover,
+    .step:hover,
+    .review-card:hover {
+        transform: none;
+    }
+
+    footer::before {
+        font-size: 15px;
+        letter-spacing: 3px;
+    }
+}
+
+/* =========================================================
+   ⚡ УВАЖЕНИЕ К НАСТРОЙКЕ УМЕНЬШЕНИЯ АНИМАЦИИ
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    header::before,
+    .hero::after,
+    .logo-icon::after {
+        animation: none !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* =========================================================
+   END — CHRISTMAS PREMIUM 2026 🎄
+========================================================= */
+
+/* =================================================
+   ALWAYS DARK MODE — DRIBSIK
+================================================= */
+
+html,
+body {
+    color-scheme: dark !important;
+}
+
+body,
+body:not(.dark-mode) {
+    --bg: #080d12 !important;
+    --bg-soft: #0c141b !important;
+    --surface: #111b24 !important;
+    --surface-2: #15212b !important;
+    --surface-3: #1b2934 !important;
+
+    --border: #263743 !important;
+    --border-light: #344956 !important;
+
+    --text: #f1f6fa !important;
+    --text-soft: #b5c3cc !important;
+    --muted: #8496a2 !important;
+
+    background-color: #080d12 !important;
+    color: #f1f6fa !important;
+}
+
+body:not(.dark-mode) header {
+    background: rgba(8, 13, 18, .96) !important;
+    border-color: #263743 !important;
+}
+
+body:not(.dark-mode) .hero {
+    background:
+        radial-gradient(circle at 85% 15%, rgba(22,132,90,.18), transparent 30%),
+        radial-gradient(circle at 10% 90%, rgba(230,57,80,.12), transparent 32%),
+        #080d12 !important;
+}
+
+body:not(.dark-mode) .hero h2,
+body:not(.dark-mode) .page-header h2,
+body:not(.dark-mode) .logo h1 {
+    color: #f1f6fa !important;
+}
+
+body:not(.dark-mode) .doctor-card,
+body:not(.dark-mode) .card,
+body:not(.dark-mode) .step,
+body:not(.dark-mode) .review-card,
+body:not(.dark-mode) .contact-card,
+body:not(.dark-mode) .info-card,
+body:not(.dark-mode) .appointment-form {
+    background: #111b24 !important;
+    color: #f1f6fa !important;
+    border-color: #263743 !important;
+}
+
+body:not(.dark-mode) .doctor-card p,
+body:not(.dark-mode) .card p,
+body:not(.dark-mode) .step p,
+body:not(.dark-mode) .review-text,
+body:not(.dark-mode) nav a {
+    color: #b5c3cc !important;
+}
+
+body:not(.dark-mode) .info,
+body:not(.dark-mode) .how-it-works,
+body:not(.dark-mode) .info-section,
+body:not(.dark-mode) .services,
+body:not(.dark-mode) .reviews,
+body:not(.dark-mode) .ai-section,
+body:not(.dark-mode) .page-header {
+    background: #0c141b !important;
+}
+
+body:not(.dark-mode) footer {
+    background: #05090d !important;
+    color: #a5b1b8 !important;
+}
+
+body:not(.dark-mode) input,
+body:not(.dark-mode) textarea,
+body:not(.dark-mode) select {
+    background: #0c141b !important;
+    color: #fff !important;
+    border-color: #344956 !important;
+}
+.theme-toggle {
+    display: none !important;
+}
