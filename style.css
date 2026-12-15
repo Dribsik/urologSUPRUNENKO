@@ -7788,3 +7788,463 @@ body:not(.dark-mode) select {
 .theme-toggle {
     display: none !important;
 }
+
+/* =====================================================
+   🎄 SUPRUNENKO — PREMIUM CHRISTMAS EDITION 2026
+   TEMPORARY WINTER DESIGN
+===================================================== */
+
+:root {
+    --xmas-green: #123c2d;
+    --xmas-green-light: #1b5940;
+    --xmas-red: #b9233c;
+    --xmas-gold: #d8b978;
+    --xmas-gold-light: #f0dba9;
+}
+
+/* ОСНОВНАЯ АТМОСФЕРА */
+
+body {
+    background:
+        radial-gradient(
+            ellipse at 50% -15%,
+            rgba(27, 89, 64, .20),
+            transparent 55%
+        ),
+        #080d12 !important;
+}
+
+/* НОВОГОДНЯЯ ГИРЛЯНДА */
+
+header {
+    position: sticky;
+    isolation: isolate;
+    border-bottom: 1px solid rgba(216,185,120,.22) !important;
+    background: rgba(7, 15, 13, .96) !important;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 17px;
+    pointer-events: none;
+
+    background:
+        radial-gradient(circle, #f4d68b 0 2px, transparent 3px)
+            0 5px / 48px 13px repeat-x,
+        radial-gradient(circle, #d94b56 0 2px, transparent 3px)
+            24px 7px / 48px 13px repeat-x,
+        radial-gradient(circle, #65c99a 0 2px, transparent 3px)
+            12px 10px / 72px 13px repeat-x;
+
+    filter: drop-shadow(0 0 4px rgba(240,210,140,.55));
+    animation: christmasLights 3s ease-in-out infinite alternate;
+}
+
+@keyframes christmasLights {
+    from { opacity: .65; }
+    to { opacity: 1; }
+}
+
+/* ЛОГОТИП */
+
+.logo-icon {
+    background: linear-gradient(
+        145deg,
+        #b9233c,
+        #174c37
+    ) !important;
+
+    box-shadow:
+        0 0 0 4px rgba(216,185,120,.06),
+        0 8px 30px rgba(185,35,60,.22) !important;
+}
+
+.logo h1 {
+    color: #f5ead3 !important;
+}
+
+/* НАВИГАЦИЯ */
+
+nav a.active {
+    background: rgba(216,185,120,.09) !important;
+    color: var(--xmas-gold-light) !important;
+}
+
+nav a.active::after {
+    background: linear-gradient(
+        90deg,
+        #b9233c,
+        #e6c987,
+        #1b5940
+    ) !important;
+}
+
+nav a:hover {
+    color: var(--xmas-gold-light) !important;
+}
+
+/* ГЛАВНЫЙ БАННЕР */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(27,89,64,.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(185,35,60,.13),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #0d1b16,
+            #080d12 65%,
+            #101713
+        ) !important;
+}
+
+.hero::after {
+    content: "✦";
+    position: absolute;
+    right: 7%;
+    bottom: 5%;
+    color: rgba(216,185,120,.16);
+    font-size: 190px;
+    pointer-events: none;
+    animation: starFloat 6s ease-in-out infinite;
+}
+
+@keyframes starFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+    50% {
+        transform: translateY(-12px) rotate(12deg);
+    }
+}
+
+.small-title {
+    color: var(--xmas-gold) !important;
+}
+
+.hero h2 span {
+    color: #e4c68c !important;
+}
+
+/* КАРТОЧКА ВРАЧА */
+
+.doctor-card {
+    background: linear-gradient(
+        145deg,
+        #14251d,
+        #0c1411
+    ) !important;
+
+    border-color: rgba(216,185,120,.25) !important;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.38),
+        0 0 35px rgba(27,89,64,.10) !important;
+}
+
+.doctor-icon img {
+    border-color: var(--xmas-gold) !important;
+    box-shadow: 0 0 0 5px rgba(216,185,120,.09);
+}
+
+.doctor-card h3 {
+    color: var(--xmas-gold-light) !important;
+}
+
+/* ЗАГОЛОВКИ */
+
+.section-title::after {
+    background: linear-gradient(
+        90deg,
+        #b9233c,
+        #e4c68c,
+        #1b5940
+    ) !important;
+
+    width: 65px;
+    height: 3px;
+}
+
+/* СЕКЦИИ */
+
+.info,
+.how-it-works,
+.info-section {
+    background: #0a110e !important;
+}
+
+.services,
+.reviews,
+.ai-section {
+    background: #0d1712 !important;
+}
+
+/* КАРТОЧКИ */
+
+.card,
+.step,
+.review-card,
+.contact-card,
+.info-card,
+.appointment-form {
+    background: linear-gradient(
+        145deg,
+        #142019,
+        #101713
+    ) !important;
+
+    border-color: rgba(216,185,120,.15) !important;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,.18);
+}
+
+.card::before {
+    background: linear-gradient(
+        90deg,
+        #b9233c,
+        #e4c68c,
+        #1b5940
+    ) !important;
+}
+
+.card:hover,
+.step:hover,
+.review-card:hover,
+.contact-card:hover,
+.info-card:hover {
+    border-color: rgba(216,185,120,.48) !important;
+}
+
+.card h3,
+.step h3,
+.contact-card h3,
+.info-card h3,
+.review-author strong {
+    color: var(--xmas-gold-light) !important;
+}
+
+/* СИМПТОМЫ */
+
+.symptoms div {
+    background: #121d17 !important;
+    border-color: rgba(216,185,120,.16) !important;
+    border-left-color: #b9233c !important;
+}
+
+.symptoms div:hover {
+    border-left-color: var(--xmas-gold) !important;
+}
+
+/* КНОПКИ */
+
+.button,
+nav a.appointment-button {
+    background: linear-gradient(
+        135deg,
+        #bd2941,
+        #82182d
+    ) !important;
+
+    box-shadow: 0 9px 28px rgba(185,35,60,.22);
+}
+
+.button:hover,
+nav a.appointment-button:hover {
+    box-shadow: 0 12px 32px rgba(185,35,60,.38);
+}
+
+/* НОВОГОДНИЙ БЛОК ЗАПИСИ */
+
+.appointment {
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(216,185,120,.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            115deg,
+            #48151e,
+            #8c1d32 48%,
+            #123b2b
+        ) !important;
+}
+
+.appointment-buttons .appointment-button {
+    color: #6b1929 !important;
+    background: #f0dfbb !important;
+}
+
+.appointment h2 {
+    color: #fff5e5;
+}
+
+/* ЗАГОЛОВКИ ВНУТРЕННИХ СТРАНИЦ */
+
+.page-header {
+    background:
+        radial-gradient(
+            circle at 50% 0,
+            rgba(27,89,64,.25),
+            transparent 50%
+        ),
+        #0c1510 !important;
+
+    border-color: rgba(216,185,120,.18) !important;
+}
+
+.page-header h2 {
+    color: #f1dfba !important;
+}
+
+/* ТАБЛИЦА ЦЕН */
+
+th {
+    background: linear-gradient(
+        120deg,
+        #731b2b,
+        #174b36
+    ) !important;
+}
+
+td:last-child {
+    color: var(--xmas-gold-light) !important;
+}
+
+/* AI ПОМОЩНИК */
+
+.ai-chat-header {
+    background: linear-gradient(
+        120deg,
+        #421620,
+        #153d2d
+    ) !important;
+}
+
+.ai-chat-avatar,
+.ai-chat-icon {
+    border-color: rgba(216,185,120,.3) !important;
+    color: var(--xmas-gold-light) !important;
+}
+
+.quick-questions button:hover {
+    border-color: var(--xmas-gold) !important;
+}
+
+/* СНЕГ НА САЙТЕ */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 40px 60px, rgba(255,255,255,.65) 99%, transparent),
+        radial-gradient(2px 2px at 120px 180px, rgba(255,255,255,.45) 99%, transparent),
+        radial-gradient(3px 3px at 220px 100px, rgba(255,255,255,.55) 99%, transparent),
+        radial-gradient(2px 2px at 300px 250px, rgba(255,255,255,.4) 99%, transparent);
+
+    background-size: 350px 300px;
+
+    animation: christmasSnow 18s linear infinite;
+    opacity: .35;
+}
+
+@keyframes christmasSnow {
+    from {
+        background-position: 0 -300px;
+    }
+    to {
+        background-position: 100px 600px;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    background: #060d09 !important;
+    border-top: 1px solid rgba(216,185,120,.22) !important;
+}
+
+footer p:first-child {
+    color: #d7bd87;
+}
+
+/* COOKIE */
+
+.cookie-banner {
+    background: #142019 !important;
+    border-color: rgba(216,185,120,.3) !important;
+}
+
+.cookie-text strong {
+    color: var(--xmas-gold-light) !important;
+}
+
+.cookie-accept {
+    background: #a92239 !important;
+}
+
+/* ПОЛЯ ФОРМ */
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea {
+    background: #0b130e !important;
+    border-color: #35483b !important;
+}
+
+.appointment-form label {
+    color: var(--xmas-gold-light) !important;
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media (max-width: 600px) {
+    .hero::after {
+        font-size: 100px;
+        right: 0;
+        opacity: .08;
+    }
+
+    header::before {
+        height: 14px;
+        background-size: 45px 12px;
+    }
+
+    .doctor-card {
+        border-radius: 18px;
+    }
+
+    .appointment {
+        padding: 45px 0;
+    }
+}
+
+/* УМЕНЬШЕНИЕ АНИМАЦИИ */
+
+@media (prefers-reduced-motion: reduce) {
+    body::after,
+    header::before,
+    .hero::after {
+        animation: none !important;
+    }
+}
+
+/* =====================================================
+   END — PREMIUM CHRISTMAS 2026
+===================================================== */
