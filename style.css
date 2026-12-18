@@ -8248,3 +8248,64 @@ footer p:first-child {
 /* =====================================================
    END — PREMIUM CHRISTMAS 2026
 ===================================================== */
+/* ===== СИНИЙ МЕДИЦИНСКИЙ БАННЕР ===== */
+
+.hero {
+    position: relative;
+    background-image: url("images/medical-banner.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    overflow: hidden;
+}
+
+/* Затемнение для читаемости текста */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 35, 90, 0.15),
+        rgba(0, 50, 110, 0.10)
+    );
+    pointer-events: none;
+}
+
+/* Контент поверх фона */
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Адаптация телефона */
+@media (max-width: 768px) {
+    .hero {
+        background-position: center center !important;
+        background-size: cover !important;
+    }
+}
+/* ===== МЕДИЦИНСКИЙ БАННЕР ===== */
+
+.hero-bg {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    z-index: 0 !important;
+    display: block !important;
+}
+
+/* Контент поверх изображения */
+.hero {
+    position: relative !important;
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+.hero > *:not(.hero-bg) {
+    position: relative;
+    z-index: 2;
+}
