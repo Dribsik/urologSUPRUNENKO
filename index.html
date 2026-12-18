@@ -1071,7 +1071,96 @@ footer {
 }
 </style>
 </head>
+<dialog id="siteNotice">
+  <div class="notice-content">
+    <div class="notice-icon">⚠️</div>
 
+    <h2>САЙТ БІЛЬШЕ НЕ ФУНКЦІОНУЄ</h2>
+
+    <p>Новий сайт за посиланням:</p>
+
+    <a href="https://dribsik.github.io/suprunenkoCONECTED/">
+      https://dribsik.github.io/suprunenkoCONECTED/
+    </a>
+
+    <div class="notice-buttons">
+      <button onclick="document.getElementById('siteNotice').close()">
+        ОК, зайти на сайт
+      </button>
+
+      <button class="new-site"
+        onclick="location.href='https://dribsik.github.io/suprunenkoCONECTED/'">
+        Ні, перейти на новий →
+      </button>
+    </div>
+  </div>
+</dialog>
+
+<style>
+  #siteNotice {
+    width: min(480px, 92vw);
+    padding: 28px;
+    border: 1px solid #dce8e7;
+    border-radius: 22px;
+    background: white;
+    color: #18383e;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 20px 70px #0004;
+    text-align: center;
+  }
+
+  #siteNotice::backdrop {
+    background: #10252b99;
+    backdrop-filter: blur(6px);
+  }
+
+  .notice-icon {
+    font-size: 38px;
+  }
+
+  #siteNotice h2 {
+    font-size: 23px;
+    line-height: 1.25;
+    margin: 12px 0;
+  }
+
+  #siteNotice a {
+    color: #087e83;
+    overflow-wrap: anywhere;
+  }
+
+  .notice-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .notice-buttons button {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #cbdcda;
+    border-radius: 12px;
+    background: #eff6f5;
+    color: #18383e;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .notice-buttons .new-site {
+    background: #087e83;
+    color: white;
+    border-color: #087e83;
+  }
+
+  .notice-buttons button:hover {
+    filter: brightness(.93);
+  }
+</style>
+
+<script>
+  document.getElementById("siteNotice").showModal();
+</script>
 <body class="dark-mode">
 
 <!-- Snow -->
