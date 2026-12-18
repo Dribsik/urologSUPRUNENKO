@@ -1576,26 +1576,7 @@ if (rejectCookies) {
     rejectCookies.addEventListener("click", () => closeCookieBanner("rejected"));
 }
 
-/* =========================================
-   WINTER SNOW
-========================================= */
 
-const snowLayer = document.getElementById("snowLayer");
-
-if (snowLayer && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const snowCount = window.innerWidth < 600 ? 22 : 45;
-
-    for (let i = 0; i < snowCount; i++) {
-        const snow = document.createElement("span");
-        snow.className = "snowflake";
-        snow.textContent = Math.random() > .5 ? "❄" : "•";
-        snow.style.left = Math.random() * 100 + "%";
-        snow.style.animationDuration = (8 + Math.random() * 14) + "s";
-        snow.style.animationDelay = (-Math.random() * 20) + "s";
-        snow.style.fontSize = (7 + Math.random() * 13) + "px";
-        snowLayer.appendChild(snow);
-    }
-}
 </script>
 
 <script src="script.js"></script>
